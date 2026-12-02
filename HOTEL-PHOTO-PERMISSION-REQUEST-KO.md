@@ -1,22 +1,50 @@
 # 호텔 사진 사용 허가 요청 자료
 
 작성일: 2026-12-02
-사이트: Indonesia Travel — https://aege87-commits.github.io/indonesia-travel/
+대상 사이트: https://aege87-commits.github.io/indonesia-travel/
 
-## 요청 목적
+## 목적과 원칙
 
-한국어 인도네시아 여행 정보 사이트의 호텔 소개 페이지에 귀 호텔의 공식 홍보 사진을 게시할 수 있는지 확인하기 위한 자료입니다. 사이트는 제휴 링크 또는 광고를 포함할 수 있으므로, 비상업적 사용에 한정하지 않고 웹 게시 및 제휴·광고가 포함된 환경에서의 사용 가능 여부를 명확히 요청합니다.
+한국어 인도네시아 여행 정보 사이트의 호텔 소개 페이지에 공식 홍보 사진을 게시할 수 있는지 확인하기 위한 자료입니다. 사이트에 향후 제휴 링크 또는 광고가 포함될 수 있으므로, 단순 편집·비상업적 사용뿐 아니라 제휴·광고가 포함된 페이지에서의 사용 가능 여부를 명시적으로 확인해야 합니다.
 
-## 호텔별 공식 문의 경로
+호텔 공식 웹사이트나 공식 CDN에 사진이 게시되어 있다는 사실만으로 제3자 사이트의 재게시 권한이 생기는 것은 아닙니다. 서면 허가 또는 명확한 라이선스가 확인되기 전에는 사진을 게시하지 않습니다.
 
-아래 연락처는 공개된 공식 문의 경로로 확인한 자료를 기준으로 기록했습니다. 실제 발송 전 공식 웹사이트에서 주소가 여전히 유효한지 다시 확인하십시오. 담당자가 바뀌거나 메일 주소가 변경되었을 수 있습니다.
+## 공식 문의 경로 및 확인 내용
 
-| 호텔 | 문의 경로 | 요청 내용 |
-|---|---|---|
-| Alila Seminyak | seminyak@alilahotels.com | 마케팅 또는 PR 담당자에게 사진 라이선스 문의 전달 요청 |
-| Alaya Resort Ubud | experience.ubud@alayahotels.com | 마케팅 또는 PR 담당자에게 사진 라이선스 문의 전달 요청 |
-| COMO Canggu | COMO 공식 이미지 라이브러리 및 미디어 문의 채널 | 이미지 라이브러리 등록·접근 절차와 웹사이트 이용 허가 범위 확인 |
-| The Apurva Kempinski Bali | charles.octoriano@kempinski.com | 프레스 담당자에게 사진 라이선스 문의 전달 요청 |
+### 1. Alila Seminyak
+
+- 공식 이메일: seminyak@alilahotels.com
+- 전화: +62 361 3021 888
+- 공식 연락처·정책: [Hyatt Alila Seminyak FAQ](https://www.hyatt.com/alila-hotels-and-resorts/en-US/dpsas-alila-seminyak/faqs), [Hotel Policies](https://www.hyatt.com/alila-hotels-and-resorts/en-US/dpsas-alila-seminyak/policies)
+- 요청: 마케팅/PR 또는 사진 권리 담당자에게 웹사이트 재게시와 제휴·광고 페이지 이용 허가를 전달해 달라고 요청합니다.
+- 주의: 공식 FAQ에 확인된 이메일은 호텔 문의 주소입니다. 이미지 라이선스 전담 담당자의 직접 이메일이라고 확인된 것은 아닙니다.
+
+### 2. Alaya Resort Ubud
+
+- 공식 이메일: experience.ubud@alayahotels.com
+- 전화: +62 361 972 200
+- 공식 연락처: [Alaya Resort Ubud Contact](https://alayahotels.com/alaya-resort-ubud/contact-us/)
+- 요청: 마케팅/PR 또는 사진 권리 담당자에게 사용 허가 문의 전달을 요청합니다.
+- 주의: 공개된 공식 연락처는 예약·일반 문의 주소입니다. 이미지 라이선스 전담 주소는 확인되지 않았습니다.
+
+### 3. COMO Canggu
+
+- 호텔 대표 연락처: +62 361 620 2228
+- WhatsApp: +62 811 3821 4571
+- 호텔 웹사이트: https://www.comohotels.com/canggu
+- 공식 이미지 라이브러리: [COMO Contact Us](https://www.comohotels.com/contact-us)
+- 미디어 센터: [COMO Media Centre](https://www.comohotels.com/media-centre)
+- 공식 안내에 따르면 신규 사용자는 이미지 라이브러리에 등록하고 양식을 작성하면 접근할 수 있습니다. 호텔을 선택한 후 기본 표시되는 첫 10개 이미지는 우선 사용 권장 이미지이며, 사용 사진은 COMO Hotels and Resorts로 크레딧을 표기해 달라고 요청합니다.
+- 중요: COMO Media Centre는 이미지 라이브러리를 언론·여행업계(press or trade)가 사용할 수 있다고 설명하면서, 비편집 목적의 상업적 사용에는 서면 허가가 필요하다고 명시합니다. 사이트에 제휴 링크·광고가 포함될 수 있으므로 상업적 이용 허가를 별도로 요청하는 편이 안전합니다.
+- 동남아시아 미디어 문의는 공식 문의 페이지에 안내된 Grimaud Communications 경로를 이용합니다. Asia Pacific 연락처로 Taufik Rahman도 표시되어 있으나, 실제 문의 전에 공식 페이지에서 최신 정보를 확인하십시오.
+
+### 4. The Apurva Kempinski Bali
+
+- 프레스 담당자: Charles Octoriano, PR & Marketing Manager
+- 이메일: charles.octoriano@kempinski.com
+- 전화: +62 361 209 2288
+- 공식 프레스 룸: [The Apurva Kempinski Bali Press Room](https://www.kempinski.com/en/the-apurva-kempinski-bali/press-room)
+- 요청: 공식 프레스 키트 또는 사진 라이브러리 제공 가능 여부, 웹사이트 재게시와 제휴·광고 페이지 사용 허가 범위를 서면으로 확인합니다.
 
 ## 영문 이메일 초안
 
@@ -32,46 +60,59 @@ I am writing to request written permission to use a selection of your hotel's of
 
 Before using any images, could you please confirm:
 
-1. Whether you can provide approved, high-resolution hotel photographs for editorial use on our website.
-2. Whether the permission covers website publication, image resizing/cropping, and use on pages that may contain clearly disclosed affiliate links or advertising.
-3. The required image credits, copyright notices, and links to your official website.
-4. Any restrictions on image selection, duration, geographic availability, or further editing.
-5. Whether you require a formal media registration, image-library account, or signed license agreement.
+1. Whether you can provide approved, high-resolution hotel photographs for publication on our website.
+2. Whether the permission covers website publication on pages that may contain clearly disclosed affiliate links or advertising.
+3. Whether image resizing, cropping, compression, and format conversion are permitted.
+4. The required image credits, copyright notices, and official links.
+5. Any restrictions on image selection, duration, territory, or further editing.
+6. Whether a formal media registration, image-library account, or signed license agreement is required.
+7. Whether the permission can be documented in writing and applies to the specific images supplied or selected.
 
-We will not publish images until we receive written approval and understand the applicable license terms. We are also happy to use images selected or supplied directly by your team.
+We will not publish any images until we receive written approval and understand the applicable license terms. We would be happy to use only images selected or supplied directly by your team.
 
-Thank you for your time and assistance. I would appreciate it if you could forward this request to the person responsible for marketing, communications, or image licensing.
+Thank you for your time and assistance. If this request should be handled by another department, I would appreciate it if you could forward it to the person responsible for marketing, communications, or image licensing.
 
 Kind regards,
 
 Indonesia Travel Editorial Team
 Website: https://aege87-commits.github.io/indonesia-travel/
 
-## 사용 허가 회신 체크리스트
+## 호텔별 COMO 이미지 라이브러리 추가 문의
+
+COMO에는 다음을 확인합니다.
+
+- 등록 계정의 사용 자격이 독립 한국어 여행 정보 사이트에도 해당하는지
+- 편집 목적의 소개 기사와 제휴 링크가 포함된 페이지를 각각 어떤 이용 유형으로 분류하는지
+- 첫 10개 권장 이미지 외의 이미지도 사용할 수 있는지
+- 사진별 크레딧 형식과 원본 파일 다운로드 조건
+- 상업적 이용에 대한 서면 허가 절차와 비용 유무
+
+## 허가 회신 체크리스트
 
 - [ ] 회신자가 이미지 권리자 또는 권한 있는 담당자인지 확인
 - [ ] 허가 대상 이미지 파일 또는 갤러리 URL 특정
 - [ ] Indonesia Travel 웹사이트 게시 허가 확인
 - [ ] 제휴 링크·광고가 포함된 페이지에서의 사용 허가 확인
 - [ ] 크롭·리사이즈·압축 등 편집 허용 범위 확인
-- [ ] 사진 크레딧 및 링크 표기 방식 확인
+- [ ] 사진 크레딧 및 공식 링크 표기 방식 확인
 - [ ] 허가 기간과 지역 제한 확인
 - [ ] 허가 철회 및 이미지 삭제 요청 절차 확인
 - [ ] 서면 허가 이메일 또는 라이선스 문서 보관
 
 ## 게시 전 운영 원칙
 
-1. 호텔 공식 사이트에 게시된 사진이라고 해서 자동으로 재사용 허가가 있는 것으로 간주하지 않습니다.
+1. 공식 호텔 사이트에 게시된 사진이라고 해서 자동으로 재사용 허가가 있는 것으로 간주하지 않습니다.
 2. 메일 회신만으로 조건이 불명확하면 추가 확인을 요청합니다.
-3. 허가가 확인되지 않은 사진은 기존 페이지의 임시 표시 영역으로 유지합니다.
-4. 이미지마다 원본 URL, 권리자, 허가 범위, 허가 날짜, 크레딧 표기를 기록합니다.
-5. Unsplash 등 공개 이미지 플랫폼 사진도 개별 사진 페이지의 라이선스와 이용 조건을 확인한 뒤 사용합니다.
+3. 허가가 확인되지 않은 사진은 호텔 페이지의 임시 표시 영역으로 유지합니다.
+4. 이미지마다 원본 URL, 권리자, 라이선스 범위, 허가 날짜, 크레딧 표기를 기록합니다.
+5. 공개 이미지 플랫폼 사진도 개별 사진 페이지의 라이선스와 이용 조건을 확인한 뒤 사용합니다.
 6. 지역 참고 사진을 호텔 시설 사진인 것처럼 표시하지 않습니다.
 
 ## 미확인 사항
 
-- 위 호텔별 담당자가 현재도 동일한 메일 주소를 사용하는지 여부
-- COMO 이미지 라이브러리의 계정 승인 조건 및 각 이미지의 허용 범위
-- 각 호텔이 Indonesia Travel의 제휴·광고 페이지에서 사진을 사용할 수 있도록 허가할지 여부
+- 호텔별로 Indonesia Travel의 제휴·광고 페이지에서 사진을 사용할 수 있도록 허가할지 여부
+- 개별 사진별 라이선스와 허가 범위
+- COMO 이미지 라이브러리의 신청 승인 여부 및 상업적 사용 허가
+- 허가 비용이나 별도 계약 필요 여부
 
-이 문서는 발송 전 검토용 초안이며, 이메일은 발송되지 않았습니다.
+이 문서는 발송 전 검토용 초안입니다. 이메일은 발송되지 않았으며, 호텔 측의 사용 허가도 아직 받지 않았습니다.
