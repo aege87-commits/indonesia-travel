@@ -1,1 +1,25 @@
-document.querySelectorAll(".menu-toggle").forEach(btn=>btn.addEventListener("click",()=>{const nav=document.querySelector(".nav");if(nav)nav.classList.toggle("open")}));
+document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
+  const nav=btn.parentElement?.querySelector(".nav")||document.querySelector(".nav");
+  if(!nav)return;
+  if(!nav.id)nav.id="site-nav-"+(index+1);
+  btn.setAttribute("type","button");
+  btn.setAttribute("aria-controls",nav.id);
+  btn.setAttribute("aria-expanded",nav.classList.contains("open")?"true":"false");
+  const closeMenu=()=>{
+    nav.classList.remove("open");
+    btn.setAttribute("aria-expanded","false");
+    btn.setAttribute("aria-label","메뉴 열기");
+  };
+  btn.addEventListener("click",()=>{
+    const isOpen=nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded",String(isOpen));
+    btn.setAttribute("aria-label",isOpen?"메뉴 닫기":"메뉴 열기");
+  });
+  nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",closeMenu));
+  document.addEventListener("keydown",event=>{
+    if(event.key==="Escape"&&nav.classList.contains("open")){
+      closeMenu();
+      btn.focus();
+    }
+  });
+});
