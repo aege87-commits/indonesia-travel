@@ -34,3 +34,6 @@
 .table-wrap tr:last-child td{border-bottom:0}
 .table-wrap td:first-child{font-weight:700;color:var(--ink)}
 @media(max-width:850px){.table-wrap{margin-left:0;margin-right:0}.table-wrap th,.table-wrap td{padding:11px 12px;font-size:12px}}
+
+/* Hotel image rights note cards */
+.photo-note{min-height:170px;padding:24px;border:1px dashed #b9cbc4;border-radius:12px;background:#f3f7f4;color:#53686a;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;line-height:1.7}
