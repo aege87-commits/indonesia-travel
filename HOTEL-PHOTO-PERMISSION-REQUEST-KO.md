@@ -116,3 +116,32 @@ COMO에는 다음을 확인합니다.
 - 허가 비용이나 별도 계약 필요 여부
 
 이 문서는 발송 전 검토용 초안입니다. 이메일은 발송되지 않았으며, 호텔 측의 사용 허가도 아직 받지 않았습니다.
+
+
+## 2026-12-02 공식 정책 재확인 보완
+
+### Alila Seminyak
+Hyatt의 공식 Alila Seminyak 정책 페이지는 전문·상업적 사진 및 영상 제작(편집물, 인플루언서/협찬 콘텐츠 포함)에 사전 서면 승인이 필요하다고 안내합니다. 다만 이는 호텔 부지 내 촬영 정책이며, 호텔이 이미 보유한 공식 홍보 사진을 외부 웹사이트에 재게시할 수 있다는 허가가 아닙니다. 기존 홍보 사진 재사용 허가를 별도로 문의해야 합니다.
+- 정책: https://www.hyatt.com/alila-hotels-and-resorts/en-US/dpsas-alila-seminyak/policies
+- 문의: seminyak@alilahotels.com
+
+### COMO Canggu
+COMO 공식 Media Centre는 호텔별 이미지 라이브러리가 있으며 언론·여행업계가 사용할 수 있다고 안내합니다. 새 사용자는 등록해야 하고, 선택 호텔의 기본 첫 10개 이미지를 우선 사용 이미지로 제안하며, 사진 크레딧은 COMO Hotels and Resorts로 표시하도록 요청합니다. 비편집 목적의 상업적 이용에는 서면 허가가 필요하다고 명시되어 있습니다. Indonesia Travel에 제휴 링크·광고가 포함될 수 있으므로, 이미지 라이브러리의 일반 사용 안내만으로 충분하다고 간주하지 말고 상업적 사용 범위를 별도로 확인합니다.
+- Media Centre: https://www.comohotels.com/media-centre
+- 공식 연락처/이미지 라이브러리: https://www.comohotels.com/contact-us
+- 글로벌 미디어 문의: louise.james@comohotels.com
+- 아시아 태평양 미디어 문의: taufik.rahman@comohotels.com
+- 호텔 문의: +62 361 620 2228
+
+### The Apurva Kempinski Bali
+호텔 공식 FAQ는 광고 촬영·전문 촬영·미디어 재생산 등 상업적 이익이나 매체 재생산을 위한 호텔 내 촬영에 허가가 필요하며, Duty Manager를 통해 서면 허가를 받아야 한다고 안내합니다. 이 역시 호텔 부지 내 촬영 규정이며, 기존 공식 홍보 사진의 웹사이트 재게시 허가와는 별도입니다.
+- 공식 FAQ: https://www.kempinski.com/en/the-apurva-kempinski-bali/overview/hotel-information/frequently-asked-questions
+- 공식 프레스 문의: Charles Octoriano, PR & Marketing Manager
+- 이메일: charles.octoriano@kempinski.com
+- 전화: +62 361 209 2288
+
+### Alaya Resort Ubud
+공식 연락처 페이지에서 experience.ubud@alayahotels.com 및 +62 361 972 200을 확인했습니다. 해당 주소는 일반 호텔 문의처이며, 사진 라이선스 담당자 전용 주소라고 확인된 것은 아닙니다.
+- 공식 연락처: https://alayahotels.com/alaya-resort-ubud/contact-us/
+
+이 정책과 연락처는 2026-12-02에 공개된 공식 페이지를 기준으로 재확인했습니다. 호텔이 Indonesia Travel에 사진 사용을 허가한 상태는 아닙니다.
