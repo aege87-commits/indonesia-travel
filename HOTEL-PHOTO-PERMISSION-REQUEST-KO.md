@@ -194,3 +194,30 @@ https://aege87-commits.github.io/indonesia-travel/
 - Viceroy Media Room은 출처 표기 조건의 무료 사용 안내가 있어 우선 원본과 현재 페이지의 사진을 대조합니다.
 - COMO는 공식 이미지 라이브러리의 preferred images와 크레딧 안내를 따르되 비편집 상업적 이용 서면 허가를 별도로 요청합니다.
 - 이 기록은 발송 준비 상태이며 실제 발송 또는 허가 완료를 뜻하지 않습니다.
+
+
+## 2026-12-03 발송 현황 업데이트
+
+Gmail 계정 `aege87@gmail.com`에서 아래 호텔 담당자에게 사진 제공 및 웹사이트 재게시 허가 문의를 개별 발송했다. 각 메일은 외관·객실·다이닝·수영장(최대 1장), 식별 가능한 얼굴이 없는 사진, 제휴 링크가 포함될 수 있는 웹페이지의 사용 가능 여부, 크롭·리사이즈 허용 범위, 크레딧·기간·제한·비용을 확인하도록 작성했다. 사진을 소셜미디어 또는 유료 광고에 사용하지 않는다는 점도 명시했다.
+
+| 호텔 | 발송 상태 | 수신처 / 비고 |
+|---|---|---|
+| Viceroy Bali | 발송 완료 | pr@viceroybali.com — 공개된 Media Room 사용 조건이 제휴 링크 포함 페이지에도 적용되는지 추가 확인 |
+| Alaya Resort Ubud | 발송 완료 | experience.ubud@alayahotels.com — 1차 요청 |
+| Capella Ubud | 후속 답변 발송 완료 | devina.hindom@capellahotels.com — 마케팅 커뮤니케이션 디렉터의 추가 정보 요청에 답변. 한국어 여행 독자, 웹사이트 및 호텔 페이지 링크, 소셜·유료 광고 사용 제외, 제휴 링크 가능성을 설명 |
+| COMO Canggu | 발송 완료 | taufik.rahman@comohotels.com — APAC 미디어 문의 |
+| Alila Seminyak | 발송 완료 | seminyak@alilahotels.com — 공식 호텔 문의처를 통해 마케팅/PR 전달 요청 |
+| Andaz Bali | 발송 대기 | 직접 확인된 사진 라이선스 담당 이메일이 없어 Hyatt 공식 문의 채널 확인 필요 |
+| The Apurva Kempinski Bali | 발송 완료 | charles.octoriano@kempinski.com — PR & Marketing Manager |
+| Hotel Indigo Bali Seminyak Beach | 후속 발송 완료 | muhammad.aryagading@ihg.com — 자동 회신이 안내한 마케팅/커뮤니케이션 담당자 |
+| Sofitel Bali Nusa Dua | 발송 완료 | Aulianty.fellina@sofitel.com — 공개된 마케팅/PR 담당 연락처 |
+| The Westin Resort Nusa Dua | 발송 대기 | 직접 확인된 사진 담당 이메일이 없어 Marriott 공식 문의 채널 확인 필요 |
+| Novotel Bali Benoa | 발송 완료 | info@novotelbalibenoa.com — 공식 호텔 문의처 |
+
+### 회신 확인
+- Capella Ubud: Devina Hindom(Marketing Communications Director)이 매체 소개, 대상 독자, 웹사이트 링크, 이미지의 소셜 게시 및 유료 홍보 여부를 문의했다. 이에 한국어 인도네시아 여행 정보 사이트와 한국어 독자층을 설명하고, 사진은 호텔 소개 페이지에만 사용하며 소셜미디어·유료 광고에는 사용하지 않겠다고 답변했다. 단, 제휴 링크가 포함될 수 있는 페이지에서의 사용 허용 여부는 명확한 서면 확인을 요청했다.
+- Alaya Resort Ubud: 1차 사진 요청 메일 발송 완료. 회신 대기.
+- Hotel Indigo Bali Seminyak Beach: 기존 자동 회신에서 안내된 마케팅 담당자에게 사진 제공 및 사용 조건을 재문의했다. 회신 대기.
+- 나머지 발송 호텔: 회신 대기.
+
+현재 11개 호텔 중 9개 호텔에 이메일을 발송했고, Andaz Bali 및 The Westin Resort Nusa Dua는 확인 가능한 담당 이메일이 없어 공식 문의 채널을 추가 확인한다. 이메일 발송은 사진 사용 허가를 의미하지 않는다. 각 호텔의 서면 허가와 사진별 크레딧·범위가 확인되기 전까지 해당 사진을 게시하지 않는다.
