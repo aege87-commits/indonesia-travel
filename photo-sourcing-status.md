@@ -129,3 +129,17 @@
 ### 결론
 - 이번 회차에서 Hotel Indigo의 현행 Marketing & PR 담당자 이메일과 Sofitel의 명시적인 저작권 제한을 기록했다.
 - 두 호텔 모두 사진 후보는 충분하지만, 허가 전에는 공식 이미지 URL을 페이지에 임베드하거나 복사하지 않는다.
+
+
+## 2026-12-03 추가 조사 10차 — COMO Canggu 및 Andaz Bali
+### COMO Canggu
+- COMO Hotels and Resorts 공식 Media Centre는 호텔별 이미지 라이브러리를 제공하며, press 또는 trade가 이미지를 사용할 수 있다고 안내한다. 비편집 목적의 상업적 사용에는 서면 허가가 필요하다고 명시한다: https://www.comohotels.com/media-centre
+- 공식 Contact Us 페이지는 신규 사용자가 이미지 라이브러리에 등록해 즉시 접근할 수 있고, 로그인 후 기본 노출되는 첫 10개 이미지를 우선 사용 이미지로 제안하며, 사용 사진의 크레딧을 COMO Hotels and Resorts로 표기하도록 요청한다: https://www.comohotels.com/contact-us
+- 미디어 문의 경로: 동남아시아 Grimaud Communications, 아시아태평양 Taufik Rahman(taufik.rahman@comohotels.com), 글로벌 Louise James(louise.james@comohotels.com). 과거 COMO Uma Canggu 보도자료에는 Bali Cluster Director of Marketing and Communications Yohanes Hutauruk(yohanes.hutauruk@comohotels.com)가 기재되어 있으나, 최신 담당 여부는 별도 확인 필요.
+- 호텔 연락처: como.canggu@comohotels.com, +62 361 6202228, WhatsApp +62 811 38214571.
+- 결론: 공식 이미지 라이브러리 등록·다운로드 경로가 명확하다. 다만 제휴 링크가 포함될 수 있는 여행 정보 페이지에서의 이용은 비편집 상업적 이용으로 분류될 수 있으므로, 서면 허가 범위 확인 후 게시한다.
+### Andaz Bali
+- Hyatt 공식 갤러리에서 호텔, 객실, 스위트, 레스토랑·바, 수영장, 해변 카테고리 및 구체적인 이미지 제목을 확인: https://www.hyatt.com/andaz/dpsaz-andaz-bali/gallery
+- Hyatt 공식 Andaz 사진·리뷰 페이지에서도 객실, 다이닝, 수영장, 해변 사진 카테고리 확인: https://www.hyatt.com/en-US/hotel/indonesia/andaz-bali/dpsaz/photos-reviews
+- 공식 멀티미디어 Linktree에는 Press Releases, Factsheet, Facilities, Guest Rooms, Wedding Images, Resort Videos 등의 자료 항목이 별도 제공됨: https://linktr.biz/multimediaandazbali
+- 갤러리 및 미디어 자료 링크의 공개는 외부 제휴·광고 페이지 재게시 허가를 의미하지 않는다. 사진 제공 및 이용 조건을 호텔 PR에 확인하기 전까지 실제 이미지 게시 대기.
