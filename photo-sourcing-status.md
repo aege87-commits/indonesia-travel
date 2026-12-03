@@ -91,3 +91,10 @@
 - Andaz Bali: 공식 멀티미디어 자료 Linktree "Multimedia Andaz Bali" 확인(https://linktr.biz/multimediaandazbali). 리조트 프레스 릴리스, 팩트시트, 시설 안내, 가상 투어, 객실(Guest Rooms), 미팅룸, 웨딩 이미지(Wedding Images), 리조트 영상 및 로고 항목이 공개되어 있어 공식 사진 자료 접근 경로가 기존 갤러리 외에 추가로 확인됨.
 - 해당 Linktree 항목의 공개만으로 이미지 파일의 제3자 제휴 여행 사이트 재게시·편집·광고 이용 허가가 확인되는 것은 아님. 이미지 라이브러리의 다운로드 조건 또는 Hyatt/호텔의 서면 허가 확인 전까지 사이트 게시 대기.
 - 사진 확보 우선순위: Guest Rooms(객실), 리조트/시설 이미지(외관·수영장), 다이닝 이미지를 각각 1장씩 확보할 수 있는지 자료실에서 확인하고, 인물이 크게 나온 사진은 제외한다.
+
+
+## 2026-12-03 추가 조사 8차
+- The Apurva Kempinski Bali: 개별 공식 보도자료 페이지에서 PRESS CONTACT, PRESS KIT와 별도로 IMAGE STOCK의 "Download Image Stocks" 링크를 명시적으로 확인. 해당 공식 링크는 Google Drive 폴더 https://drive.google.com/drive/folders/1vBkSWWK5XG91kt-Cr_9jEL_VIqeySGk8?usp=drive_link 로 연결된다. 공식 보도자료 예시: https://www.kempinski.com/en/the-apurva-kempinski-bali/press-room/swara-apurva (페이지 하단 IMAGE STOCK, Download Image Stocks).
+- 담당자: Charles Octoriano Seran, PR & Marketing Manager, +62 361 209 2288, charles.octoriano@kempinski.com.
+- 이는 이전에 확인한 Press Kit PDF와 별도로 실제 이미지 스톡 저장소 링크가 공개되어 있음을 의미한다. 다만 링크된 Google Drive 파일/폴더의 라이선스 및 제3자 제휴 여행 사이트 게시, 편집·크롭, 광고 페이지 사용 조건은 아직 확인되지 않았다. 저장소 파일별 사용 안내를 확인하고, 불명확하면 담당자에게 서면 확인 후 사용한다.
+- Viceroy Bali: 공식 Media Room은 고해상도 이미지를 magazine, newspaper 및 website use로 무료 사용 가능하며 Viceroy Bali 크레딧 표기를 조건으로 명시한다(https://www.viceroybali.com/en/media-room/). 별도 Terms of Use는 원칙적으로 콘텐츠 복제·재게시를 제한하되, "Except as otherwise expressly provided and agreed to in writing" 예외를 둔다(https://www.viceroybali.com/en/terms-of-use/). 따라서 Media Room의 명시적 웹사이트 사용 허용 범위에 해당하는 자료를 출처 표기와 함께 사용한다. 이미 반영된 외관·객실·수영장·다이닝 4장 및 크레딧을 유지한다.
