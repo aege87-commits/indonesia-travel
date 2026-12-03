@@ -143,3 +143,28 @@
 - Hyatt 공식 Andaz 사진·리뷰 페이지에서도 객실, 다이닝, 수영장, 해변 사진 카테고리 확인: https://www.hyatt.com/en-US/hotel/indonesia/andaz-bali/dpsaz/photos-reviews
 - 공식 멀티미디어 Linktree에는 Press Releases, Factsheet, Facilities, Guest Rooms, Wedding Images, Resort Videos 등의 자료 항목이 별도 제공됨: https://linktr.biz/multimediaandazbali
 - 갤러리 및 미디어 자료 링크의 공개는 외부 제휴·광고 페이지 재게시 허가를 의미하지 않는다. 사진 제공 및 이용 조건을 호텔 PR에 확인하기 전까지 실제 이미지 게시 대기.
+
+
+## 2026-12-03 발리 11개 호텔 페이지 실물 이미지 태그 재점검
+
+GitHub main 브랜치의 11개 발리 호텔 HTML을 다시 읽어 <img> 태그의 존재 여부와 이미지 원본 호스트를 확인했습니다. 이는 페이지에 이미지 태그가 있다는 뜻이며, 이미지 권리 허가를 확인했다는 뜻은 아닙니다.
+
+| 호텔 | 현재 HTML 이미지 태그 수 | 상태 |
+|---|---:|---|
+| Alaya Resort Ubud | 0 | 임시 이미지 영역 유지. 승인 사진 요청 필요 |
+| Alila Seminyak | 3 | Hyatt 이미지 호스트. 외부 재게시·제휴 광고 허가 필요 |
+| Andaz Bali | 10 | Hyatt 이미지 호스트. 외부 재게시·제휴 광고 허가 필요 |
+| The Apurva Kempinski Bali | 8 | Kempinski 이미지 호스트 및 기존 이미지 혼재 가능성. 개별 파일 승인 필요 |
+| Capella Ubud | 12 | Capella 공식 도메인 이미지. 제휴 페이지 허가 필요 |
+| COMO Canggu | 0 | 임시 이미지 영역 유지. 이미지 라이브러리/승인 사진 요청 필요 |
+| Hotel Indigo Bali Seminyak Beach | 10 | storage.guirez.com 호스트의 권리 관계 확인 필요 |
+| Novotel Bali Benoa | 12 | 호텔 공식 도메인 이미지. Accor 사전 서면 허가 필요 |
+| Sofitel Bali Nusa Dua | 13 | Accor 계열 이미지 호스트. 사전 서면 허가 필요 |
+| Viceroy Bali | 4 | 공식 Media Room 무료 사용·출처 표기 안내가 확인된 4장 반영 상태 |
+| The Westin Resort Nusa Dua | 18 | Marriott 이미지 호스트. 외부 재게시·제휴 광고 허가 필요 |
+
+### 후속 작업
+- 호텔별 사진 제공 및 재게시 허가 요청 수신처와 공통 영문 메일 초안을 `HOTEL-PHOTO-PERMISSION-REQUEST-KO.md`에 추가했습니다.
+- 담당자 이메일이 공식적으로 확인되지 않은 Andaz Bali와 Westin은 대표 공식 문의 채널을 통해 PR/Marketing 담당자 연결이 필요합니다.
+- 실제 이메일 발송은 연결된 메일 계정이 확인되지 않아 아직 이루어지지 않았습니다.
+- 사진 목표는 호텔별 외관·객실·수영장·다이닝 4장입니다. 얼굴이 크게 보이는 사진은 제외하고, 쿠팡 트래블은 사용하지 않습니다.
