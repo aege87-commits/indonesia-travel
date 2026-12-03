@@ -86,3 +86,8 @@
 .affiliate-booking-panel .affiliate-pending{margin:12px 0 0;padding:11px 13px;border-radius:8px;background:#fff;color:#687b77;font-size:12px}
 .affiliate-booking-panel .affiliate-disclosure-inline{margin:10px 0 0;font-size:11px}
 @media(max-width:600px){.affiliate-booking-panel{padding:18px 16px}.affiliate-booking-panel h2{font-size:18px}.affiliate-booking-panel a{width:100%;justify-content:center}}
+
+/* Neutral photo placeholder for hotel assets awaiting documented reuse permission. */
+.photo-pending{display:flex;align-items:center;justify-content:center;min-height:150px;padding:18px;background:linear-gradient(135deg,#edf4f0,#e1ece7);color:#526b66;text-align:center;font-size:13px;font-weight:600;border-radius:10px}
+.capella-gallery .photo-pending{width:100%;min-height:190px}
+.capella-room .photo-pending{width:100%;min-height:170px}
