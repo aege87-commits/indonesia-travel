@@ -98,3 +98,17 @@
 - 담당자: Charles Octoriano Seran, PR & Marketing Manager, +62 361 209 2288, charles.octoriano@kempinski.com.
 - 이는 이전에 확인한 Press Kit PDF와 별도로 실제 이미지 스톡 저장소 링크가 공개되어 있음을 의미한다. 다만 링크된 Google Drive 파일/폴더의 라이선스 및 제3자 제휴 여행 사이트 게시, 편집·크롭, 광고 페이지 사용 조건은 아직 확인되지 않았다. 저장소 파일별 사용 안내를 확인하고, 불명확하면 담당자에게 서면 확인 후 사용한다.
 - Viceroy Bali: 공식 Media Room은 고해상도 이미지를 magazine, newspaper 및 website use로 무료 사용 가능하며 Viceroy Bali 크레딧 표기를 조건으로 명시한다(https://www.viceroybali.com/en/media-room/). 별도 Terms of Use는 원칙적으로 콘텐츠 복제·재게시를 제한하되, "Except as otherwise expressly provided and agreed to in writing" 예외를 둔다(https://www.viceroybali.com/en/terms-of-use/). 따라서 Media Room의 명시적 웹사이트 사용 허용 범위에 해당하는 자료를 출처 표기와 함께 사용한다. 이미 반영된 외관·객실·수영장·다이닝 4장 및 크레딧을 유지한다.
+
+
+## 2026-12-03 추가 조사 8차 보완 — The Apurva Kempinski Bali
+- 공식 사진 갤러리 페이지를 직접 열어 이미지 링크 11개를 확인: https://www.kempinski.com/en/the-apurva-kempinski-bali/gallery
+- 페이지 내 분류: Exterior, Rooms & Suites, Restaurants, Spa, Meetings & Events, Videos.
+- 개별 공식 CDN 이미지 링크 확인(사진 원본 후보이며, 재게시 허가를 뜻하지 않음):
+  - 외관 후보: https://storage.kempinski.com/cdn-cgi/image/w%3D1920%2Cf%3Dauto%2Cfit=scale-down%2Cg%3Dauto/ki-cms-prod/images/4/6/4/7/18547464-2-eng-GB/d64a384148bc-84152167_4K.jpg
+  - 야외 수영장 후보: https://storage.kempinski.com/cdn-cgi/image/w%3D1920%2Cf%3Dauto%2Cfit=scale-down%2Cg%3Dauto/ki-cms-prod/images/4/8/8/8/18068884-2-eng-GB/3abaaa1a6607-84154605_4K.jpg
+  - 레스토랑 후보: https://storage.kempinski.com/cdn-cgi/image/w%3D1920%2Cf%3Dauto%2Cfit=scale-down%2Cg%3Dauto/ki-cms-prod/images/8/6/4/3/17923468-2-eng-GB/c72da40793b5-84152385_4K.jpg
+- 객실 후보도 공식 갤러리의 Rooms & Suites 분류에서 확인되지만, 개별 이미지의 용도·크레딧·재게시 조건은 아직 확인되지 않았다.
+- 공식 보도자료 "Swara Apurva Launching" 페이지에도 PRESS CONTACT와 별도로 IMAGE STOCK / Download Image Stocks가 표시되어 있고, 공식 Google Drive 이미지 스톡 폴더로 연결됨: https://www.kempinski.com/en/the-apurva-kempinski-bali/press-room/swara-apurva . 담당자 Charles Octoriano Seran, PR & Marketing Manager, charles.octoriano@kempinski.com, +62 361 209 2288.
+- 공식 FAQ는 호텔 부지에서 광고·전문 촬영 및 미디어 재생산을 목적으로 촬영할 때 서면 허가가 필요하다고 설명한다: https://www.kempinski.com/en/the-apurva-kempinski-bali/overview/hotel-information/frequently-asked-questions . 이는 호텔 내 직접 촬영 허가 규정이며, 기존 호텔 공식 사진의 외부 웹사이트 재게시 라이선스와는 구분한다.
+- 결론: 공식 갤러리/CDN 이미지 및 다운로드 저장소까지 접근 경로를 확인했으나, Indonesia Travel의 제휴 링크·광고 포함 페이지에서 사진을 재게시할 수 있다는 명시적 허가는 아직 없다. 사진을 페이지에 복사하거나 CDN URL로 직접 임베드하지 않고, 담당자에게 4장(외관·객실·수영장·다이닝) 제공 및 제휴 페이지 사용 허가를 서면으로 요청할 단계다.
+- 대상 상세 페이지 파일: hotels/apurva-kempinski.html. 기존 임시/외부 이미지 표시는 권리 확인 전까지 유지한다.
