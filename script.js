@@ -35,9 +35,9 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
     }
   };
   const path=window.location.pathname;
-  const isHotelDetail=/\\/hotels\\/[^/]+\\.html$/.test(path);
+  const isHotelDetail=path.includes("/hotels/")&&path.endsWith(".html");
   if(!isHotelDetail)return;
-  const slug=path.split("/").pop().replace(/\\.html$/,"");
+  const slug=path.split("/").pop().slice(0,-5);
   const main=document.querySelector("main");
   if(!main||main.querySelector("[data-affiliate-booking-panel]"))return;
   const panel=document.createElement("section");
