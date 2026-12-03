@@ -33,3 +33,15 @@
 - 이미지 크레딧과 허가 기간 및 철회 조건
 
 이 기록은 작업 관리용이며, 법률 자문이나 사진 사용 허가 확인서가 아니다.
+
+
+## 2026-12-03 추가 조사
+- Hotel Indigo Bali Seminyak Beach: 공식 갤러리에서 Arrival Area, Main Pool, 객실, 빌라, Breakfast Club Seminyak 사진 카테고리 확인. 공식 갤러리: https://seminyak.hotelindigo.com/en/gallery . 갤러리 공개만으로 제3자 여행 사이트 및 제휴·광고 페이지 재게시 권한은 확인되지 않아 이미지 게시 대기.
+- Sofitel Bali Nusa Dua Beach Resort: 공식 사이트에 Media Photo Gallery가 있고 Restaurant, Rooms, Villas 등 사진 분류 확인. 공식 갤러리: https://sofitelbalinusadua.com/gallery/ . 공식 법적 고지에서 사이트 요소의 무단 사용 및 상업적 사용을 금지하므로, 별도 서면 허가 전까지 이미지 게시 대기.
+- Mandarin Oriental Jakarta: 공식 Mandarin Oriental Media Centre에서 Jakarta Press Kit 및 Media Gallery 확인. 외관, 로비, 스위트·객실 사진을 제공하며 보도자료·미디어 문의처도 안내. 공식 미디어센터: https://press.mandarinoriental.com/jakarta/?lang=eng . 미디어센터 공개 사진의 제휴 여행 페이지 재게시 가능 범위는 페이지상 명확하지 않아 호텔 미디어 담당자 확인 전까지 게시 대기.
+- Capella Ubud: 공식 UGC 약관은 일반 이용자가 올린 콘텐츠를 호텔 그룹이 수집·사용하기 위해 이용자 허락을 받는 구조를 설명한다. 이는 호텔 공식 사진을 제3자가 가져다 쓸 수 있다는 허가가 아니다. 공식 약관: https://capellahotels.com/en/capella-ubud/ugc-terms-and-conditions . 별도 미디어 제공/허가 확인 전까지 게시 대기.
+
+## 공식 자료 확인과 게시 권한의 구분
+- 이번 조사에서 Hotel Indigo Bali Seminyak Beach, Sofitel Bali Nusa Dua, Mandarin Oriental Jakarta의 공식 사진 자료실을 추가로 확인했다.
+- 다만 Sofitel의 법적 고지는 사이트 요소의 무단 재사용 및 상업적 이용을 제한한다. 다른 호텔도 갤러리/프레스룸에 사진이 있다는 사실만으로 재게시 권한이 확인되는 것은 아니다.
+- 따라서 이번 단계에서는 사진 후보와 공식 자료실 주소를 기록했으며, 권한이 확인되지 않은 원본 사진을 사이트에 복사하거나 외부 이미지 URL로 연결하지 않았다.
