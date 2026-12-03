@@ -1,6 +1,9 @@
 /* Build a compact four-photo hotel gallery from existing image sources already present on each page. */
 (() => {
   const root = document.querySelector("main") || document.body;
+  const slug = window.location.pathname.split("/").pop().slice(0, -5);
+  const rightsApprovedSlugs = new Set(["viceroy-bali"]);
+  const rightsApproved = rightsApprovedSlugs.has(slug);
   const candidates = Array.from(root.querySelectorAll("img"))
     .filter(img => img.src && !img.closest(".curated-gallery") && !img.hidden);
   const categoryRules = [
@@ -11,7 +14,7 @@
   ];
   const personAlt = /woman|man\b|people|person|guest|staff|chef|child|children|kid|여성|남성|인물|직원|셰프|어린이|아이들/i;
   const seen = new Set();
-  const safe = candidates.filter(img => {
+  const safe = (rightsApproved ? candidates : []).filter(img => {
     const alt = img.alt || "";
     const src = img.currentSrc || img.src;
     if (personAlt.test(alt) || seen.has(src)) return false;
@@ -39,7 +42,7 @@
   const subtitle = document.createElement("p");
   subtitle.textContent = chosen.length
     ? "외관·객실·수영장·다이닝 중심으로 추린 대표 이미지입니다."
-    : "사용 조건을 확인할 수 있는 대표 사진 자료를 확보하는 중입니다.";
+    : "현재 이 호텔은 홈페이지 사진 사용 허가가 확인되지 않아 사진을 게시하지 않습니다.";
   heading.append(title, subtitle);
   gallery.append(heading);
   if (chosen.length) {
@@ -60,12 +63,12 @@
   } else {
     const note = document.createElement("p");
     note.className = "curated-gallery-note";
-    note.textContent = "사진을 임의로 대체하지 않습니다. 호텔 공식 이미지와 사용 허가를 확인한 뒤 등록합니다.";
+    note.textContent = "사진을 임의로 대체하지 않습니다. 호텔 공식 이미지의 홈페이지 게시 및 제휴 페이지 이용 허가가 확인된 뒤 등록합니다.";
     gallery.append(note);
   }
   const credit = document.createElement("p");
   credit.className = "curated-gallery-credit";
-  credit.textContent = "사진 출처는 각 호텔의 공식 이미지 페이지를 기준으로 확인합니다. 재가공·다운로드·상업적 사용은 별도 이용 허가와 출처 조건을 확인해야 합니다.";
+  credit.textContent = "사진은 사용 허가가 확인된 호텔만 게시합니다. 이미지 내 인물 노출은 alt 문구만으로 판별할 수 없으므로, 식별 가능한 인물이 포함된 사진은 별도 검수 전 게시하지 않습니다.";
   gallery.append(credit);
   if (hero && hero.parentNode) hero.insertAdjacentElement("afterend", gallery);
   else root.insertBefore(gallery, root.firstChild);
