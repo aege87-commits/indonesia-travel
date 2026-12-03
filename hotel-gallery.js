@@ -4,6 +4,8 @@
   const slug = window.location.pathname.split("/").pop().slice(0, -5);
   const rightsApprovedSlugs = new Set(["viceroy-bali"]);
   const rightsApproved = rightsApprovedSlugs.has(slug);
+  if (slug === "capella-ubud" && root.querySelector(".capella-gallery")) return;
+  if (root.querySelector(".curated-gallery")) return;
   const candidates = Array.from(root.querySelectorAll("img"))
     .filter(img => img.src && !img.closest(".curated-gallery") && !img.hidden);
   const categoryRules = [
@@ -31,6 +33,7 @@
     if (chosen.length < 4 && !used.has(img)) { chosen.push(img); used.add(img); }
   });
   candidates.forEach(img => { img.hidden = true; img.setAttribute("aria-hidden", "true"); });
+  root.querySelectorAll(".photo-pending").forEach(node => node.remove());
   const hero = root.querySelector(".hero, .hotel-hero, .hotel-detail-hero, .hero-section");
   const gallery = document.createElement("section");
   gallery.className = "curated-gallery";
@@ -42,7 +45,7 @@
   const subtitle = document.createElement("p");
   subtitle.textContent = chosen.length
     ? "외관·객실·수영장·다이닝 중심으로 추린 대표 이미지입니다."
-    : "현재 이 호텔은 홈페이지 사진 사용 허가가 확인되지 않아 사진을 게시하지 않습니다.";
+    : "호텔의 서면 사진 사용 허가를 확인한 뒤 네 가지 대표 장면을 등록합니다.";
   heading.append(title, subtitle);
   gallery.append(heading);
   if (chosen.length) {
@@ -61,10 +64,22 @@
     });
     gallery.append(grid);
   } else {
-    const note = document.createElement("p");
-    note.className = "curated-gallery-note";
-    note.textContent = "사진을 임의로 대체하지 않습니다. 호텔 공식 이미지의 홈페이지 게시 및 제휴 페이지 이용 허가가 확인된 뒤 등록합니다.";
-    gallery.append(note);
+    const grid = document.createElement("div");
+    grid.className = "curated-gallery-grid";
+    [["외관·전체 전경","외관 사진 사용 허가 확인 후 등록"],["대표 객실","객실 사진 사용 허가 확인 후 등록"],["수영장","수영장 사진 사용 허가 확인 후 등록"],["레스토랑·다이닝","다이닝 사진 사용 허가 확인 후 등록"]].forEach(([label,alt]) => {
+      const figure = document.createElement("figure");
+      figure.className = "curated-gallery-item curated-gallery-pending-item";
+      const placeholder = document.createElement("div");
+      placeholder.className = "curated-gallery-pending";
+      placeholder.setAttribute("role","img");
+      placeholder.setAttribute("aria-label",alt);
+      placeholder.textContent = "사진 사용 허가 확인 후 등록";
+      const caption = document.createElement("figcaption");
+      caption.textContent = label;
+      figure.append(placeholder,caption);
+      grid.append(figure);
+    });
+    gallery.append(grid);
   }
   const credit = document.createElement("p");
   credit.className = "curated-gallery-credit";
