@@ -8,6 +8,8 @@ INDONESIA TRAVEL 웹사이트 파일
 - essentials.html: 여행 준비 체크리스트
 - travel-info.html: 항공·교통·음식·결제·안전 종합 가이드
 - faq.html: 자주 묻는 질문
+- season.html: 여행 시기·날씨 가이드
+- budget.html: 여행 예산 가이드
 - flights.html: 항공·공항 가이드
 - transport.html: 현지 교통 가이드
 - food.html: 음식·식당 가이드
