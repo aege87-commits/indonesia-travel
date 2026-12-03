@@ -59,3 +59,9 @@
 - The Westin은 Marriott의 명시적인 재사용 제한 때문에 별도 서면 허가 없이는 다운로드·복사·게시하지 않는다.
 - Capella Ubud은 공식 PR 담당자 이메일을 확인했으므로 사진 제공 및 상업·제휴 페이지 재게시 허가를 요청할 수 있는 상태다.
 - Andaz Bali와 Novotel Bali Benoa는 사진 후보는 확인했지만 제3자 재게시 허가 문구를 확인하지 못했다.
+
+
+## 2026-12-03 추가 조사 3차
+- Capella Ubud: 2026년 4월 공식 보도자료 "Keliki, Our Home" PDF에서 "High-res images can be downloaded here"라는 사진 다운로드 안내와 미디어 담당자 Devina Hindom(devina.hindom@capellahotels.com)를 재확인. 보도자료 원문: https://capellahotels.com/assets/docs/ubud/Press_Release_Capella_Ubud_8th_Anniversary_-_Keliki_Our_Home.pdf . PDF에 사진 다운로드 링크가 있다는 점은 확인했으나, 링크된 이미지의 제휴 여행 사이트 재게시·편집·광고 페이지 이용 허가 범위는 명시적으로 확인되지 않음. 따라서 다운로드 링크를 사진 사용 라이선스로 간주하지 않고, 담당자에게 사진 제공 및 이용 범위를 확인할 대상으로 분류.
+- 공식 자료 확인: https://capellahotels.com/en/capella-ubud/press
+- 다음 조치: Capella Ubud에 외관·객실·수영장·다이닝 사진 4장 제공 가능 여부와 인도네시아 여행 안내 사이트의 제휴 링크 포함 페이지에서의 재게시, 크롭·리사이즈, 출처 표기 조건을 문의한다. 회신 전에는 사이트에 게시하지 않는다.
