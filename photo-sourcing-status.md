@@ -112,3 +112,20 @@
 - 공식 FAQ는 호텔 부지에서 광고·전문 촬영 및 미디어 재생산을 목적으로 촬영할 때 서면 허가가 필요하다고 설명한다: https://www.kempinski.com/en/the-apurva-kempinski-bali/overview/hotel-information/frequently-asked-questions . 이는 호텔 내 직접 촬영 허가 규정이며, 기존 호텔 공식 사진의 외부 웹사이트 재게시 라이선스와는 구분한다.
 - 결론: 공식 갤러리/CDN 이미지 및 다운로드 저장소까지 접근 경로를 확인했으나, Indonesia Travel의 제휴 링크·광고 포함 페이지에서 사진을 재게시할 수 있다는 명시적 허가는 아직 없다. 사진을 페이지에 복사하거나 CDN URL로 직접 임베드하지 않고, 담당자에게 4장(외관·객실·수영장·다이닝) 제공 및 제휴 페이지 사용 허가를 서면으로 요청할 단계다.
 - 대상 상세 페이지 파일: hotels/apurva-kempinski.html. 기존 임시/외부 이미지 표시는 권리 확인 전까지 유지한다.
+
+
+## 2026-12-03 추가 조사 9차 — 발리 호텔 미디어 문의 경로
+### Hotel Indigo Bali Seminyak Beach
+- 공식 갤러리에서 Arrival Area, Main Pool, 객실, 스위트, 빌라, Sava Spa, Secret Garden Pool, Breakfast Club Seminyak 사진 카테고리 확인: https://seminyak.hotelindigo.com/en/gallery
+- 공식 보도자료 페이지 확인: https://seminyak.hotelindigo.com/en/press-release
+- 공식 문의 페이지에서 Marketing & PR 담당자 Cecilia Dea, cecilia.dea@ihg.com 및 (Kusuma.Ian@ihg.com) 확인. 대표 문의 hotelindigobali.reservations@ihg.com, +62-361-2099999.
+- 과거 개장 보도자료에는 고해상도 사진 다운로드 링크와 당시 PR 담당자 연락처가 포함되어 있으나, 현재 유효한 사진 라이브러리 권한인지 확인 필요: https://www.luxuryhotelawards.com/wp-content/uploads/sites/8/2018/05/IHG-Press-Release-The-world%E2%80%99s-first-Hotel-Indigo%C2%AE-in-a-resort-location-opens-in-Bali.pdf
+- 현재 담당자에게 4장(외관·객실·수영장·다이닝) 제공과 Indonesia Travel 제휴·광고 포함 페이지 재게시, 크롭·리사이즈, 크레딧 조건을 문의할 수 있는 경로 확보. 갤러리 사진 자체의 외부 재게시 허가는 아직 미확인.
+### Sofitel Bali Nusa Dua Beach Resort
+- 공식 미디어 사진 갤러리에서 Restaurant, Fitness, Spa, Rooms, Weddings, Villas 카테고리 확인: https://sofitelbalinusadua.com/gallery/
+- 공식 법적 고지는 Accor 사이트의 사진·콘텐츠 복제, 수정, 재게시 및 상업적 이용에 사전 서면 허가가 필요하다고 명시: https://sofitelbalinusadua.com/legal-notices/
+- 공식 호텔 연락처: SOFITEL.BaliNusaDua.Reservation@sofitel.com, +62 (361) 849 2888, WhatsApp +62 811 386 9354.
+- 사진 갤러리 접근 가능하지만 제3자 제휴·광고 여행 페이지 재게시 허가는 확인되지 않음. Accor/호텔 Sales & Marketing에 서면 허가 요청 전까지 게시 대기.
+### 결론
+- 이번 회차에서 Hotel Indigo의 현행 Marketing & PR 담당자 이메일과 Sofitel의 명시적인 저작권 제한을 기록했다.
+- 두 호텔 모두 사진 후보는 충분하지만, 허가 전에는 공식 이미지 URL을 페이지에 임베드하거나 복사하지 않는다.
