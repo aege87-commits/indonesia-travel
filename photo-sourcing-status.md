@@ -70,3 +70,10 @@
 ## 2026-12-03 추가 조사 4차
 - The Apurva Kempinski Bali: 공식 Press Room에서 Press Kit 다운로드 링크와 미디어 담당자 Charles Octoriano(PR & Marketing Manager), 전화 +62 361 209 2288 및 이메일 문의 링크를 확인. 공식 페이지: https://www.kempinski.com/en/the-apurva-kempinski-bali/press-room . Press Kit PDF: https://www.kempinski.com/en/content/download/71520/file/Press_Kit_-_The_Apurva_Kempinski_Bali.pdf?inline=1&version=1 . 프레스 자료 및 담당자 경로는 확보했으나, PDF/사진의 제휴 여행 사이트 재게시·편집·광고 이용 권한은 확인되지 않음. 담당자에게 외관·객실·수영장·다이닝 사진 제공 및 상업·제휴 페이지 이용 가능 범위를 확인할 후보로 추가.
 - 주의: 공식 Press Kit 다운로드 가능 여부와 사진의 제3자 웹사이트 재게시 라이선스는 별개로 취급한다. 서면 허가 전 이미지를 사이트에 복사하거나 외부 URL로 게시하지 않는다.
+
+
+## 2026-12-03 추가 조사 5차
+- Capella Ubud: 공식 Press Release 허브를 다시 확인. 페이지에 PR 직접 문의 주소 devina.hindom@capellahotels.com가 명시되어 있으며, 2026년 4월 8주년 보도자료와 2026년 11월 영업·마케팅 책임자 인사 발표가 게시되어 있음. 공식 페이지: https://capellahotels.com/en/capella-ubud/press .
+- 2026년 4월 보도자료 PDF의 3페이지에 "High-res images can be downloaded here" 문구와 Devina Hindom(Director of Marketing and Communications) 연락처가 명시됨. 원문: https://capellahotels.com/assets/docs/ubud/Press_Release_Capella_Ubud_8th_Anniversary_-_Keliki_Our_Home.pdf#page=3 .
+- 별도 공식 보도자료(2025년 가족 여행 상품)에서도 고해상도 이미지 다운로드 안내 및 동일 미디어 담당자 연락처를 확인. 원문: https://capellahotels.com/assets/docs/ubud/Press_Release_Capella_Ubud_Launches_A_Bespoke_Family_Getaway_.pdf#page=3 .
+- 확인 결과: 사진 자료 다운로드 경로와 담당자 이메일은 반복적으로 공개되어 있어 사진 요청 경로가 명확하다. 그러나 다운로드 파일의 이용허락 범위(제휴 링크가 포함된 제3자 여행 사이트 게시, 크롭·리사이즈, 광고 수익 페이지 이용)는 공개 문서에 구체적으로 적혀 있지 않다. 담당자에게 서면 확인 후 허가 범위에 맞춰 반영한다.
