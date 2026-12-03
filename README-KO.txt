@@ -6,6 +6,13 @@ INDONESIA TRAVEL 웹사이트 파일
 - stays.html: 호텔·숙소 선택 가이드
 - connectivity.html: 유심·eSIM
 - essentials.html: 여행 준비 체크리스트
+- travel-info.html: 항공·교통·음식·결제·안전 종합 가이드
+- flights.html: 항공·공항 가이드
+- transport.html: 현지 교통 가이드
+- food.html: 음식·식당 가이드
+- money.html: 환전·결제 가이드
+- safety.html: 안전·건강 가이드
+- itineraries.html: 추천 여행 일정
 - about.html: 사이트 소개
 - disclosure.html: 제휴·광고 고지
 - privacy.html: 개인정보 안내

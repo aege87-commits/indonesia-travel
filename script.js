@@ -1,3 +1,4 @@
+document.querySelectorAll(".nav").forEach(nav=>{const about=Array.from(nav.querySelectorAll("a")).find(a=>/about\.html$/.test(a.getAttribute("href")||""));if(about&&!Array.from(nav.querySelectorAll("a")).some(a=>/travel-info\.html$/.test(a.getAttribute("href")||""))){const prefix=(about.getAttribute("href")||"").startsWith("../")?"../":"";const link=document.createElement("a");link.href=prefix+"travel-info.html";link.textContent="여행 정보";nav.insertBefore(link,about);}});
 document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
   const nav=btn.parentElement?.querySelector(".nav")||document.querySelector(".nav");
   if(!nav)return;
