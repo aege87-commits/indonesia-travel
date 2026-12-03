@@ -34,7 +34,7 @@
   });
   candidates.forEach(img => { img.hidden = true; img.setAttribute("aria-hidden", "true"); });
   root.querySelectorAll(".photo-pending").forEach(node => node.remove());
-  const hero = root.querySelector(".hero, .hotel-hero, .hotel-detail-hero, .hero-section");
+  const hero = root.querySelector(".hero, .hotel-hero, .hotel-detail-hero, .hero-section, .alaya-hero, .indi-hero, .nv-hero, .wd-hero");
   const gallery = document.createElement("section");
   gallery.className = "curated-gallery";
   gallery.setAttribute("aria-label", "호텔 대표 사진");
