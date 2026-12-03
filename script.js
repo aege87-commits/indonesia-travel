@@ -24,3 +24,55 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
     }
   });
 });
+
+/* Affiliate booking layer: Agoda first, provider-neutral for future partners. */
+(function(){
+  const affiliateConfig={
+    priority:["agoda","coupangTravel"],
+    providers:{
+      agoda:{label:"Agoda",enabled:false,links:{}},
+      coupangTravel:{label:"쿠팡 트래블",enabled:false,links:{}}
+    }
+  };
+  const path=window.location.pathname;
+  const isHotelDetail=/\\/hotels\\/[^/]+\\.html$/.test(path);
+  if(!isHotelDetail)return;
+  const slug=path.split("/").pop().replace(/\\.html$/,"");
+  const main=document.querySelector("main");
+  if(!main||main.querySelector("[data-affiliate-booking-panel]"))return;
+  const panel=document.createElement("section");
+  panel.className="affiliate-booking-panel";
+  panel.setAttribute("data-affiliate-booking-panel","");
+  const heading=document.createElement("h2");
+  heading.textContent="예약 사이트에서 조건 비교하기";
+  const intro=document.createElement("p");
+  intro.textContent="객실 유형, 조식, 세금·봉사료, 취소 및 환불 조건을 같은 기준으로 비교한 뒤 예약하세요.";
+  panel.append(heading,intro);
+  let activeCount=0;
+  affiliateConfig.priority.forEach(key=>{
+    const provider=affiliateConfig.providers[key];
+    const href=provider&&provider.enabled&&provider.links[slug];
+    if(!href)return;
+    const link=document.createElement("a");
+    link.href=href;
+    link.textContent=provider.label+"에서 예약 조건 확인";
+    link.target="_blank";
+    link.rel="sponsored nofollow noopener";
+    panel.append(link);
+    activeCount++;
+  });
+  if(activeCount===0){
+    const pending=document.createElement("p");
+    pending.className="affiliate-pending";
+    pending.textContent="Agoda 제휴 승인 및 호텔별 추적 링크 발급 후 이곳에 예약 버튼을 연결합니다. 현재 이 사이트에는 제휴 추적 링크가 적용되어 있지 않습니다.";
+    panel.append(pending);
+  }else{
+    const note=document.createElement("p");
+    note.className="affiliate-disclosure-inline";
+    note.textContent="일부 링크는 제휴 링크일 수 있으며, 예약이 완료되면 운영자가 수수료를 받을 수 있습니다. 예약 금액과 조건은 각 예약 사이트에서 확인하세요.";
+    panel.append(note);
+  }
+  const existing=main.querySelector(".hotel-booking");
+  if(existing)existing.insertAdjacentElement("afterend",panel);
+  else main.append(panel);
+})();
