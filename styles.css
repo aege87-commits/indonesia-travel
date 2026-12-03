@@ -42,3 +42,15 @@
 
 /* FAQ page */
 .faq-group{padding:28px 0;border-bottom:1px solid var(--line)}.faq-group h2{font-size:25px;letter-spacing:-.04em;margin:0 0 16px}.faq-item{border:1px solid var(--line);border-radius:10px;background:#fff;margin:10px 0;overflow:hidden}.faq-item summary{cursor:pointer;list-style:none;padding:17px 48px 17px 20px;font-size:14px;font-weight:700;position:relative}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary:after{content:'＋';position:absolute;right:20px;top:14px;color:var(--teal);font-size:20px}.faq-item[open] summary:after{content:'−'}.faq-answer{padding:0 20px 18px;color:var(--muted);font-size:13px}.faq-answer p{margin:0}.faq-item:focus-within{outline:2px solid #9dc5bb;outline-offset:2px}
+
+
+/* Hotel detail planning guidance */
+.hotel-planning-notes{margin:30px 0;padding:24px 26px;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:12px;background:#f5f8f6;line-height:1.75}
+.hotel-planning-notes h2{margin:0 0 18px;font-size:23px;letter-spacing:-.035em;color:var(--ink)}
+.hotel-planning-notes h3{margin:20px 0 8px;font-size:16px;color:var(--teal)}
+.hotel-planning-notes p,.hotel-planning-notes li{font-size:13px;color:#53686a}
+.hotel-planning-notes p{margin:8px 0}
+.hotel-planning-notes ul{padding-left:20px;margin:8px 0}
+.hotel-planning-notes li{padding:3px 0}
+.hotel-planning-notes a{color:var(--teal);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.hotel-planning-notes{padding:19px 17px;margin:22px 0}.hotel-planning-notes h2{font-size:20px}.hotel-planning-notes h3{font-size:15px}}
