@@ -10,6 +10,7 @@ INDONESIA TRAVEL 웹사이트 파일
 - faq.html: 자주 묻는 질문
 - season.html: 여행 시기·날씨 가이드
 - budget.html: 여행 예산 가이드
+- culture.html: 현지 문화·기본 회화
 - flights.html: 항공·공항 가이드
 - transport.html: 현지 교통 가이드
 - food.html: 음식·식당 가이드
