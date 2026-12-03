@@ -73,3 +73,7 @@
 .hotel-booking a{display:inline-flex;align-items:center;gap:7px;padding:10px 15px;border-radius:8px;background:#1e5e5a;color:#fff!important;font-size:13px;font-weight:700;text-decoration:none!important}
 .hotel-booking a:hover{background:#174b48}
 @media(max-width:600px){.hotel-booking{padding:18px 16px}.hotel-booking h2{font-size:18px}.hotel-booking a{width:100%;justify-content:center;text-align:center}}
+
+/* Two-column content grids used across destination, flight and transport guides */
+.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:850px){.grid.two{grid-template-columns:1fr}}
