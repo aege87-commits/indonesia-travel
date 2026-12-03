@@ -23,7 +23,7 @@ a{color:var(--teal)}.site-header{height:72px;border-bottom:1px solid #e5ece8;dis
 nav{display:flex;gap:22px;white-space:nowrap;font-size:13px}nav a{text-decoration:none;color:var(--ink)}
 .wrap{max-width:1040px;margin:0 auto;padding:24px}
 .breadcrumb{font-size:12px;color:var(--muted);margin:4px 0 26px}.breadcrumb a{text-decoration:none}
-.hero{min-height:410px;border-radius:20px;overflow:hidden;position:relative;display:flex;align-items:flex-end;padding:42px;color:white;background:linear-gradient(90deg,rgba(7,34,32,.78),rgba(7,34,32,.18)),linear-gradient(0deg,rgba(0,0,0,.38),transparent 60%),url("https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2023/07/24/0329/DPSAZ-P0874-Aerial-Main-Pool-Ocean-View.jpg/DPSAZ-P0874-Aerial-Main-Pool-Ocean-View.16x9.jpg?imwidth=2560") center/cover no-repeat}
+.hero{min-height:410px;border-radius:20px;overflow:hidden;position:relative;display:flex;align-items:flex-end;padding:42px;color:white;background:linear-gradient(135deg,#173a3d,#477a72 60%,#d4b887)}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,34,32,.12),transparent);pointer-events:none}
 .hero-content{position:relative;z-index:1;max-width:780px}.kicker{font-size:11px;letter-spacing:.18em;font-weight:800;color:#ffc477;margin:0 0 12px}
 h1{font-size:clamp(38px,6vw,62px);line-height:1.08;margin:0 0 16px;color:white}.hero p{font-size:17px;max-width:760px;margin:0}
@@ -36,6 +36,9 @@ section{padding:30px 0;border-top:1px solid #e5ece8}h2{font-size:27px;margin:0 0
 .btn.secondary{background:#edf4f0;color:var(--teal);border:1px solid var(--line)}
 footer{border-top:1px solid var(--line);padding:26px 24px;color:var(--muted);font-size:12px;text-align:center}
 @media(max-width:700px){.site-header{padding:12px 16px;height:auto;align-items:flex-start;flex-direction:column}nav{gap:14px;flex-wrap:wrap}.wrap{padding:18px}.hero{min-height:390px;padding:26px}.facts{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}h2{font-size:23px}}
+
+.menu-toggle{display:none;border:1px solid #dce8df;background:#fff;color:#17383b;border-radius:8px;padding:8px 12px;font-size:20px;cursor:pointer}
+@media(max-width:700px){.site-header{position:relative;display:flex;flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap}.menu-toggle{display:block}.site-header .nav{display:none;flex-basis:100%;width:100%;flex-direction:column;align-items:flex-start;gap:12px;padding:10px 0}.site-header .nav.open{display:flex}}
 </style>
   <link rel="canonical" href="https://aege87-commits.github.io/indonesia-travel/hotels/andaz-bali.html">
 <link rel="stylesheet" href="../hotel-gallery.css">
@@ -43,7 +46,7 @@ footer{border-top:1px solid var(--line);padding:26px 24px;color:var(--muted);fon
 <body>
 <header class="site-header">
 <a class="brand" href="../index.html"><span class="brand-mark">ID</span><span>INDONESIA TRAVEL<small>한국인을 위한 인도네시아 여행 가이드</small></span></a>
-<nav class="nav"><a href="../index.html">홈</a><a href="../destinations.html">여행지</a><a href="../stays.html">숙소</a><a href="../bali-hotels.html">발리 호텔</a><a href="../connectivity.html">유심·인터넷</a><a href="../essentials.html">여행 준비</a><a href="../about.html">소개</a></nav>
+<button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button><nav class="nav"><a href="../index.html">홈</a><a href="../destinations.html">여행지</a><a href="../stays.html">숙소</a><a href="../bali-hotels.html">발리 호텔</a><a href="../connectivity.html">유심·인터넷</a><a href="../essentials.html">여행 준비</a><a href="../about.html">소개</a></nav>
 </header>
 <main class="wrap">
 <div class="breadcrumb"><a href="../index.html">홈</a> / <a href="../bali-hotels.html">호텔</a> / 발리 / Andaz Bali</div>
@@ -122,6 +125,6 @@ footer{border-top:1px solid var(--line);padding:26px 24px;color:var(--muted);fon
 <section class="hotel-booking"><h2>공식 예약 및 객실 확인</h2><p>예약 가능 객실, 날짜별 요금, 조식 포함 여부와 취소 조건은 호텔 공식 채널에서 확인하세요.</p><div class="hotel-actions"><a href="https://www.hyatt.com/andaz/en-US/dpsaz-andaz-bali" target="_blank" rel="noopener">Hyatt 공식 사이트에서 객실·예약 확인 ↗</a></div></section>
 </main>
 <footer>© Indonesia Travel · 한국인을 위한 인도네시아 여행 가이드<br><a href="../about.html">사이트 소개</a> · <a href="../disclosure.html">제휴·광고 고지</a> · <a href="../privacy.html">개인정보 안내</a></footer>
-<script src="../hotel-gallery.js" defer></script>
+<script src="../script.js" defer></script><script src="../hotel-gallery.js" defer></script>
 </body>
 </html>
