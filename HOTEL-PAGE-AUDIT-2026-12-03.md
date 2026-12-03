@@ -57,10 +57,10 @@ HTML 원본에서 이미지 태그가 확인된 페이지는 다음과 같다.
 이 절은 위의 초기 HTML 이미지 태그 수 집계 이후 적용한 최신 main 브랜치 정비 결과다. 위 표의 이미지 태그 수는 수정 전 스냅샷이므로 현재 표시 상태로 해석하지 않는다.
 
 ### 공통 사진 영역
-- 호텔 상세 31개 페이지에서 공통 script.js가 실행되도록 확인했다. 기존 누락이던 Alila Seminyak, Andaz Bali, Sofitel Bali Nusa Dua에도 스크립트와 모바일 메뉴 토글을 추가했다.
+- 호텔 상세 31개 페이지에서 공통 script.js와 hotel-gallery.js가 실행되도록 확인했다. 기존 누락이던 Alila Seminyak, Andaz Bali, Sofitel Bali Nusa Dua에도 스크립트와 모바일 메뉴 토글을 추가했다.
 - Viceroy Bali는 확인된 Media Room 조건에 따른 기존 사진 4장을 유지한다. 제휴 링크 포함 페이지 적용 여부는 별도 확인 대상이다.
 - Capella Ubud는 외관·객실·수영장·다이닝의 4개 자리표시자만 유지한다.
-- 나머지 29개 호텔 페이지는 공통 스크립트가 사진 자리표시자를 중복 제거하고 동일한 4개 카테고리의 자리표시자를 생성한다. 서면 허가 전 실제 사진은 표시하지 않는다.
+- 나머지 29개 호텔 페이지는 hotel-gallery.js가 기존 중복 자리표시자를 제거하고 동일한 4개 카테고리의 자리표시자를 생성한다. 서면 허가 전 실제 사진은 표시하지 않는다.
 - Alaya, Alila, Andaz, Hotel Indigo, Novotel Bali Benoa, Sofitel, Westin의 권리 미확인 외부 히어로 배경 이미지를 그라데이션 배경으로 교체했다.
 
 ### 모바일·내부 링크
