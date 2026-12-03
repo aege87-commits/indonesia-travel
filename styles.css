@@ -39,3 +39,6 @@
 .photo-note{min-height:170px;padding:24px;border:1px dashed #b9cbc4;border-radius:12px;background:#f3f7f4;color:#53686a;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;line-height:1.7}
 
 @media(min-width:851px) and (max-width:1100px){.site-header{padding-left:3vw;padding-right:3vw;gap:12px}.brand{font-size:13px}.nav{gap:10px;font-size:11px}}
+
+/* FAQ page */
+.faq-group{padding:28px 0;border-bottom:1px solid var(--line)}.faq-group h2{font-size:25px;letter-spacing:-.04em;margin:0 0 16px}.faq-item{border:1px solid var(--line);border-radius:10px;background:#fff;margin:10px 0;overflow:hidden}.faq-item summary{cursor:pointer;list-style:none;padding:17px 48px 17px 20px;font-size:14px;font-weight:700;position:relative}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary:after{content:'＋';position:absolute;right:20px;top:14px;color:var(--teal);font-size:20px}.faq-item[open] summary:after{content:'−'}.faq-answer{padding:0 20px 18px;color:var(--muted);font-size:13px}.faq-answer p{margin:0}.faq-item:focus-within{outline:2px solid #9dc5bb;outline-offset:2px}
