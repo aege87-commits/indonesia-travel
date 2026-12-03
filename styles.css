@@ -65,3 +65,11 @@
 .journey-card p{margin:0 0 13px;color:var(--muted);font-size:12px;line-height:1.75}
 @media(max-width:1000px){.journey-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.journey-grid{grid-template-columns:1fr}.journey-card{padding:18px}.hero-actions .btn{flex:1 1 100%}}
+
+/* Consistent official booking panel across all hotel detail pages */
+.hotel-booking{margin:28px 0;padding:22px 24px;border:1px solid #d5e3dc;border-left:4px solid #2d706b;border-radius:12px;background:#f5f9f6}
+.hotel-booking h2{margin:0 0 8px;color:#173a3d;font-size:20px;letter-spacing:-.025em}
+.hotel-booking p{margin:0 0 13px;color:#5e7170;font-size:13px;line-height:1.7}
+.hotel-booking a{display:inline-flex;align-items:center;gap:7px;padding:10px 15px;border-radius:8px;background:#1e5e5a;color:#fff!important;font-size:13px;font-weight:700;text-decoration:none!important}
+.hotel-booking a:hover{background:#174b48}
+@media(max-width:600px){.hotel-booking{padding:18px 16px}.hotel-booking h2{font-size:18px}.hotel-booking a{width:100%;justify-content:center;text-align:center}}
