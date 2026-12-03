@@ -77,3 +77,12 @@
 /* Two-column content grids used across destination, flight and transport guides */
 .grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:850px){.grid.two{grid-template-columns:1fr}}
+
+/* Agoda-first affiliate booking panel; additional providers can be enabled later. */
+.affiliate-booking-panel{margin:24px 0;padding:22px 24px;border:1px solid #d6e5dd;border-radius:13px;background:linear-gradient(135deg,#f3f8f4,#edf5f1)}
+.affiliate-booking-panel h2{margin:0 0 8px;color:#173a3d;font-size:20px;letter-spacing:-.025em}
+.affiliate-booking-panel p{margin:0 0 12px;color:#5b706d;font-size:13px;line-height:1.7}
+.affiliate-booking-panel a{display:inline-flex;margin:3px 8px 5px 0;padding:11px 16px;border-radius:8px;background:#17645f;color:#fff!important;font-size:13px;font-weight:700;text-decoration:none!important}
+.affiliate-booking-panel .affiliate-pending{margin:12px 0 0;padding:11px 13px;border-radius:8px;background:#fff;color:#687b77;font-size:12px}
+.affiliate-booking-panel .affiliate-disclosure-inline{margin:10px 0 0;font-size:11px}
+@media(max-width:600px){.affiliate-booking-panel{padding:18px 16px}.affiliate-booking-panel h2{font-size:18px}.affiliate-booking-panel a{width:100%;justify-content:center}}
