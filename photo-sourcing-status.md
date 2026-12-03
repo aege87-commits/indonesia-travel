@@ -77,3 +77,11 @@
 - 2026년 4월 보도자료 PDF의 3페이지에 "High-res images can be downloaded here" 문구와 Devina Hindom(Director of Marketing and Communications) 연락처가 명시됨. 원문: https://capellahotels.com/assets/docs/ubud/Press_Release_Capella_Ubud_8th_Anniversary_-_Keliki_Our_Home.pdf#page=3 .
 - 별도 공식 보도자료(2025년 가족 여행 상품)에서도 고해상도 이미지 다운로드 안내 및 동일 미디어 담당자 연락처를 확인. 원문: https://capellahotels.com/assets/docs/ubud/Press_Release_Capella_Ubud_Launches_A_Bespoke_Family_Getaway_.pdf#page=3 .
 - 확인 결과: 사진 자료 다운로드 경로와 담당자 이메일은 반복적으로 공개되어 있어 사진 요청 경로가 명확하다. 그러나 다운로드 파일의 이용허락 범위(제휴 링크가 포함된 제3자 여행 사이트 게시, 크롭·리사이즈, 광고 수익 페이지 이용)는 공개 문서에 구체적으로 적혀 있지 않다. 담당자에게 서면 확인 후 허가 범위에 맞춰 반영한다.
+
+
+## 2026-12-03 추가 조사 6차
+- Alaya Resort Ubud: 공식 Alaya Hotels & Resorts 웹사이트에서 호텔 상세 소개 및 객실·다이닝 경험 카테고리를 확인(https://alayahotels.com/alaya-resort-ubud/). 공식 연락처 페이지에 Alaya Resort Ubud 문의 이메일 experience.ubud@alayahotels.com, 전화 +62 361 972 200이 공개되어 있음(https://alayahotels.com/alaya-group/contact-us/).
+- Alaya Resort Ubud의 공식 Linktree(factsheet.alayahotels)에는 "Image Collection", "About Alaya", "Logo", "Official Video" 항목이 연결되어 있어 이미지 컬렉션 접근 경로를 추가 확인 대상으로 기록(https://linktr.ee/factsheet.alayahotels).
+- Alaya 공식 사이트에는 객실 유형(Deluxe Room, Alaya Room, Suite) 및 Dining 경험 소개가 확인되며, 외관·객실·수영장·다이닝 4장 구성에 필요한 사진 후보 범주가 존재한다. 다만 공식 사이트 및 Linktree의 공개 이미지가 제3자 제휴 여행 페이지에 재게시 가능하다는 명시적 라이선스는 확인되지 않았다.
+- 조치: 호텔 담당자 experience.ubud@alayahotels.com에 사진 4장 제공 및 제휴·상업 페이지 재게시/크롭/리사이즈 허가 범위를 문의할 수 있는 경로 확보. 회신 또는 명시적 라이선스 확인 전에는 사진 게시 대기.
+- 참고: 검색 결과의 GKA 회사 소개 PDF에 Alaya Resort 사진이 포함되어 있으나, 이는 설계·프로젝트 회사의 포트폴리오 자료로 보이며 호텔 사진 사용권 증빙으로 간주하지 않는다.
