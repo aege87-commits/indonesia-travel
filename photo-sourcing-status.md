@@ -45,3 +45,17 @@
 - 이번 조사에서 Hotel Indigo Bali Seminyak Beach, Sofitel Bali Nusa Dua, Mandarin Oriental Jakarta의 공식 사진 자료실을 추가로 확인했다.
 - 다만 Sofitel의 법적 고지는 사이트 요소의 무단 재사용 및 상업적 이용을 제한한다. 다른 호텔도 갤러리/프레스룸에 사진이 있다는 사실만으로 재게시 권한이 확인되는 것은 아니다.
 - 따라서 이번 단계에서는 사진 후보와 공식 자료실 주소를 기록했으며, 권한이 확인되지 않은 원본 사진을 사이트에 복사하거나 외부 이미지 URL로 연결하지 않았다.
+
+
+## 2026-12-03 추가 조사 2차
+- Capella Ubud: 공식 Press Release 페이지에서 미디어 문의 담당자 Devina Hindom 및 devina.hindom@capellahotels.com 확인. 공식 프레스 페이지: https://capellahotels.com/en/capella-ubud/press . 사진 제공 및 제휴·상업 페이지 재게시 허가를 요청할 수 있는 담당자 경로 확보. 허가 회신 전 사진 게시 대기.
+- The Westin Resort Nusa Dua, Bali: Marriott 공식 사진 갤러리에서 외관, 메인 수영장, 객실, Dining 사진 확인(사진 갤러리: https://www.marriott.com/en-us/hotels/dpswi-the-westin-resort-nusa-dua-bali/photos/). Marriott 이용약관은 일반 사이트 콘텐츠의 다운로드·복제·재게시 권한을 부여하지 않으며, Online Travel Company 약관은 Marriott 콘텐츠의 다운로드·복사·재사용에 사전 서면 허가를 요구한다. 따라서 현재 공개 사진은 후보로만 기록하고 게시 대기.
+- Andaz Bali: Hyatt 공식 갤러리에서 객실·스위트·레스토랑·수영장·해변 사진 카테고리 확인(https://www.hyatt.com/andaz/dpsaz-andaz-bali/gallery). 갤러리 공개만으로 제3자 사이트 재게시 권한은 확인되지 않아 게시 대기.
+- Novotel Bali Benoa: 호텔 공식 갤러리에서 Facade & Lobby, Room & Villas, Restaurant & Bar, Spa 등의 사진 카테고리 확인(https://www.novotelbalibenoa.com/gallery/). 사진 재게시 권한은 확인되지 않아 게시 대기.
+- Alila Seminyak: Hyatt 공식 정책 페이지에서 전문·상업적 사진 및 영상 제작은 사전 서면 승인이 필요하다고 확인(https://www.hyatt.com/alila-hotels-and-resorts/en-US/dpsas-alila-seminyak/policies). 이는 호텔 내 촬영 정책이며, 공식 갤러리 사진의 제3자 재게시 허가로 해석하지 않음. 별도 사진 라이선스 확인 전 게시 대기.
+
+## 이번 조사 결론
+- 이번 회차에서 공식 사진 갤러리/미디어 담당자 또는 사용 제한 정책이 확인된 호텔 5곳을 추가 기록했다.
+- The Westin은 Marriott의 명시적인 재사용 제한 때문에 별도 서면 허가 없이는 다운로드·복사·게시하지 않는다.
+- Capella Ubud은 공식 PR 담당자 이메일을 확인했으므로 사진 제공 및 상업·제휴 페이지 재게시 허가를 요청할 수 있는 상태다.
+- Andaz Bali와 Novotel Bali Benoa는 사진 후보는 확인했지만 제3자 재게시 허가 문구를 확인하지 못했다.
