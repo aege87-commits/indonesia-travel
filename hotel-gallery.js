@@ -1,4 +1,4 @@
-/* Build a compact four-photo hotel gallery from verified image sources already present on each page. */
+/* Build a compact four-photo hotel gallery from existing image sources already present on each page. */
 (() => {
   const root = document.querySelector("main") || document.body;
   const candidates = Array.from(root.querySelectorAll("img"))
