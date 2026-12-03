@@ -145,3 +145,52 @@ COMO 공식 Media Centre는 호텔별 이미지 라이브러리가 있으며 언
 - 공식 연락처: https://alayahotels.com/alaya-resort-ubud/contact-us/
 
 이 정책과 연락처는 2026-12-02에 공개된 공식 페이지를 기준으로 재확인했습니다. 호텔이 Indonesia Travel에 사진 사용을 허가한 상태는 아닙니다.
+
+
+## 2026-12-03 발리 11개 호텔 사진 제공·재게시 문의 준비
+
+아래는 공개된 공식 호텔 페이지 또는 공식 보도자료에서 확인한 연락처입니다. 이메일 계정이 아직 연결되지 않아 실제 발송은 되지 않았으며, 발송 준비 목록입니다.
+
+| 호텔 | 수신처 | 연락처 구분 |
+|---|---|---|
+| Viceroy Bali | pr@viceroybali.com | 공식 Media Room/보도자료 PR 담당 |
+| Alaya Resort Ubud | experience.ubud@alayahotels.com | 공식 호텔 문의 |
+| Capella Ubud | devina.hindom@capellahotels.com; info.ubud@capellahotels.com | Devina Hindom은 공식 보도자료상 마케팅 커뮤니케이션 담당, info는 일반 문의 |
+| COMO Canggu | taufik.rahman@comohotels.com; louise.james@comohotels.com; como.canggu@comohotels.com | 공식 Media Requests 및 호텔 문의 |
+| Alila Seminyak | seminyak@alilahotels.com | Hyatt 공식 호텔 연락처 |
+| Andaz Bali | Hyatt 공식 문의 채널 | 사진 전담 이메일 추가 확인 필요 |
+| The Apurva Kempinski Bali | charles.octoriano@kempinski.com | 공식 Press Room PR & Marketing Manager |
+| Hotel Indigo Bali Seminyak Beach | cecilia.dea@ihg.com; Kusuma.Ian@ihg.com | 공식 Contact 페이지 Marketing & PR |
+| Sofitel Bali Nusa Dua | Aulianty.fellina@sofitel.com; SOFITEL.BaliNusaDua.Reservation@sofitel.com | 공개 행사자료상 마케팅/PR 담당 및 공식 호텔 문의 |
+| The Westin Resort Nusa Dua | Marriott 공식 호텔 문의 채널 | 사진 담당 이메일 추가 확인 필요 |
+| Novotel Bali Benoa | info@novotelbalibenoa.com; H1922-RE1@accor.com | Accor 공식 호텔 페이지 이메일 |
+
+### 호텔별 영문 요청 메일 초안
+
+**Subject: Urgent Request for Approved Hotel Photos and Website Usage Permission – Indonesia Travel**
+
+Dear Marketing / Public Relations Team,
+
+I am preparing the Bali hotel profiles for Indonesia Travel, an independent Korean-language travel information website introducing accommodation and destinations in Indonesia.
+
+Website: https://aege87-commits.github.io/indonesia-travel/
+
+Could you please provide four approved, high-resolution photographs of your property: (1) exterior/resort overview, (2) guest room, (3) swimming pool, and (4) restaurant/dining? We prefer images without prominent identifiable faces.
+
+Please confirm in writing that the selected images may be published on our hotel profile page, including a page that may contain clearly disclosed affiliate links or advertising. Please also confirm whether cropping, resizing, compression and format conversion are allowed, and advise the required credit line, official link, usage period, restrictions or fees.
+
+If you have a media library or downloadable press kit, please share the access link and identify the images approved for this use. If another colleague handles image licensing, please forward this request to the relevant marketing, PR or licensing contact.
+
+We are ready to publish as soon as we receive the approved images and written usage terms. Thank you for your prompt assistance.
+
+Kind regards,
+Indonesia Travel Editorial Team
+https://aege87-commits.github.io/indonesia-travel/
+
+### 처리 기준
+- 호텔별 개별 메일로 발송하며 서로의 주소를 노출하지 않습니다.
+- 사진은 외관·객실·수영장·다이닝 각 1장, 얼굴이 크게 보이지 않는 컷으로 요청합니다.
+- 제휴 링크·광고 페이지 사용, 크롭·리사이즈, 크레딧, 기간, 비용을 함께 확인합니다.
+- Viceroy Media Room은 출처 표기 조건의 무료 사용 안내가 있어 우선 원본과 현재 페이지의 사진을 대조합니다.
+- COMO는 공식 이미지 라이브러리의 preferred images와 크레딧 안내를 따르되 비편집 상업적 이용 서면 허가를 별도로 요청합니다.
+- 이 기록은 발송 준비 상태이며 실제 발송 또는 허가 완료를 뜻하지 않습니다.
