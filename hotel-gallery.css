@@ -10,3 +10,5 @@
 .curated-gallery-credit{font-size:10px;color:#7a8987;margin:9px 0 0;line-height:1.6}
 img[hidden]{display:none!important}
 @media(max-width:760px){.curated-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.curated-gallery{padding:0 18px;margin:22px auto 28px}.curated-gallery-heading h2{font-size:20px}}
+
+.curated-gallery-pending-item{display:flex;flex-direction:column;aspect-ratio:auto;overflow:visible;background:transparent}.curated-gallery-pending{aspect-ratio:4/3;width:100%;display:grid;place-items:center;padding:12px;text-align:center;border:1px dashed #b8cbc2;border-radius:12px;background:linear-gradient(135deg,#e6efea,#d7e5dd);color:#627775;font-size:12px}.curated-gallery-pending-item figcaption{margin-top:7px;font-size:12px;font-weight:700;color:#304f4e}
