@@ -203,3 +203,13 @@ HTML 원본에서 이미지 태그가 확인된 페이지는 다음과 같다.
 - 이 결과는 메인 URL에 한정된다. 55개 sitemap URL 전체 또는 31개 호텔 상세 페이지의 색인 상태를 의미하지 않는다.
 - 다음 점검은 주요 허브 페이지와 호텔 상세 페이지의 URL 검사를 표본 및 우선순위 순으로 진행하고, 미색인 페이지에 대해서만 원인을 확인한다.
 - 근거: 사용자가 제공한 Google Search Console 화면(2026-12-04).
+
+
+## 2026-12-04 Google Search Console destinations.html URL 검사 결과
+
+- 사용자가 제공한 Search Console URL 검사 화면에서 `https://aege87-commits.github.io/indonesia-travel/destinations.html`에 대해 'URL이 Google에 등록되어 있음'으로 표시됨.
+- 같은 화면에서 '페이지 색인이 생성됨' 및 HTTPS 제공 상태가 정상(녹색 체크)으로 표시됨.
+- 메인 홈페이지와 여행지 안내 페이지의 색인 상태가 각각 확인되었다.
+- 이 결과는 두 URL에 한정되며, 나머지 전체 사이트 페이지의 색인 상태를 의미하지 않는다.
+- 다음 점검 대상은 숙소 목록 페이지 `stays.html`이며, 이후 여행 필수 정보 및 호텔 상세 페이지를 확인한다.
+- 근거: 사용자가 제공한 Google Search Console 화면(2026-12-04).
