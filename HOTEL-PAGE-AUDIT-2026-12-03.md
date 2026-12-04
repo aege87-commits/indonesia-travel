@@ -193,3 +193,13 @@ HTML 원본에서 이미지 태그가 확인된 페이지는 다음과 같다.
 - 현재 sitemap은 기본 경로의 정규 URL을 포함하고 있으며 추적 매개변수 URL은 포함하지 않는다. 따라서 해당 보고 항목은 추적 매개변수가 붙은 URL과 기본 URL의 중복 인식일 가능성이 있다. 다만 영향을 받는 URL 각각의 페이지 HTML canonical 및 Google 선택 canonical을 확인하기 전에는 확정하지 않는다.
 - 조치 원칙: canonical을 일괄 변경하거나 추적 매개변수 URL을 sitemap에 추가하지 않는다. 사이트맵 처리 결과를 기다리고, URL 검사에서 예시 URL의 Google 선택 canonical이 기본 URL과 일치하는지 확인한다.
 - 이번 화면 확인은 사용자가 제공한 2026-12-04 스크린샷을 근거로 기록했다. Google의 후속 사이트맵 처리 완료 여부는 아직 확인되지 않았다.
+
+
+## 2026-12-04 Google Search Console 메인 페이지 URL 검사 결과
+
+- 사용자가 제공한 Search Console URL 검사 화면에서 메인 URL `https://aege87-commits.github.io/indonesia-travel/`에 대해 'URL이 Google에 등록되어 있음'으로 표시됨.
+- 같은 화면에서 '페이지 색인이 생성됨' 및 HTTPS 제공 상태가 정상(녹색 체크)으로 표시됨.
+- 따라서 메인 홈페이지 URL은 Google 등록 및 색인 생성 상태가 확인된 것으로 기록한다.
+- 이 결과는 메인 URL에 한정된다. 55개 sitemap URL 전체 또는 31개 호텔 상세 페이지의 색인 상태를 의미하지 않는다.
+- 다음 점검은 주요 허브 페이지와 호텔 상세 페이지의 URL 검사를 표본 및 우선순위 순으로 진행하고, 미색인 페이지에 대해서만 원인을 확인한다.
+- 근거: 사용자가 제공한 Google Search Console 화면(2026-12-04).
