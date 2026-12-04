@@ -28,9 +28,10 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
 /* Affiliate booking layer: Agoda first, provider-neutral for future partners. */
 (function(){
   const affiliateConfig={
-    priority:["agoda","coupangTravel"],
+    priority:["agoda","tripcom","coupangTravel"],
     providers:{
       agoda:{label:"Agoda",enabled:false,links:{}},
+      tripcom:{label:"Trip.com",enabled:false,links:{}},
       coupangTravel:{label:"쿠팡 트래블",enabled:false,links:{}}
     }
   };
@@ -66,7 +67,7 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
   if(activeCount===0){
     const pending=document.createElement("p");
     pending.className="affiliate-pending";
-    pending.textContent="Agoda 제휴 승인 및 호텔별 추적 링크 발급 후 이곳에 예약 버튼을 연결합니다. 현재 이 사이트에는 제휴 추적 링크가 적용되어 있지 않습니다.";
+    pending.textContent="Agoda 승인 및 호텔별 추적 링크 발급 또는 Trip.com 등 제휴 서비스의 실제 링크 설정 후 이곳에 예약 버튼을 연결합니다. 현재 이 사이트에는 제휴 추적 링크가 적용되어 있지 않습니다.";
     panel.append(pending);
   }else{
     const note=document.createElement("p");
