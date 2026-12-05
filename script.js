@@ -44,14 +44,14 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
 
   if(main.querySelector("[data-affiliate-booking-panel]"))return;
 
-  /* Keep the three hotel information buttons at the top.
-     Remove duplicate booking cards and show only the Trip.com affiliate CTA. */
-  main.querySelectorAll(".vb-cta, .hotel-booking, [data-old-booking-panel]").forEach(el=>el.remove());
-
   const tripUrl=affiliateConfig.providers.tripcom.enabled
     ? affiliateConfig.providers.tripcom.links[slug]
     : "";
+
+  /* Only replace legacy booking cards when a verified affiliate URL exists.
+     If no affiliate URL is configured, preserve the hotel's existing official booking link. */
   if(!tripUrl)return;
+  main.querySelectorAll(".vb-cta, .hotel-booking, [data-old-booking-panel]").forEach(el=>el.remove());
 
   const panel=document.createElement("section");
   panel.className="affiliate-booking-panel";
