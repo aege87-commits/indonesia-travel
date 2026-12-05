@@ -42,21 +42,30 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
   const main=document.querySelector("main");
   if(!main)return;
 
-  if(main.querySelector("[data-affiliate-booking-panel]"))return;
-
   const tripUrl=affiliateConfig.providers.tripcom.enabled
     ? affiliateConfig.providers.tripcom.links[slug]
     : "";
 
-  /* Remove obsolete hotel-owned room/booking panels on every hotel page.
-     Keep hotel facts/contact details and only add the approved Trip.com panel when configured. */
-  main.querySelectorAll(".vb-cta, .hotel-booking, .booking, .hotel-official-link, [data-old-booking-panel]").forEach(el=>el.remove());
+  /* Remove legacy hotel-specific booking CTA cards on every hotel detail page.
+     Preserve informational sections (room policies, reservation checklist, contact details)
+     and all hotel facts/photos. Existing affiliate panels are rebuilt below. */
+  main.querySelectorAll(
+    ".vb-cta, .hotel-booking, .booking, .hotel-official-link, " +
+    ".capella-book, .alaya-book, .como-book, " +
+    "[data-old-booking-panel], [data-legacy-booking-panel]"
+  ).forEach(el=>el.remove());
+
+  /* Remove only heading-led booking CTA sections, not informational checklists. */
   main.querySelectorAll("h1,h2,h3,h4").forEach(heading=>{
-    if(/객실 확인 및 예약|예약하기|공식 홈페이지.*예약|공식 홈페이지 및 예약/i.test(heading.textContent||"")){
-      const panel=heading.closest("section, .booking, .hotel-booking, .hotel-official-link, .vb-cta");
+    const title=(heading.textContent||"").replace(/\\s+/g," ").trim();
+    if(/^(객실 확인 및 예약|공식 홈페이지에서 객실·예약 정보 확인|호텔 공식 홈페이지 및 예약|예약하기)$/i.test(title)){
+      const panel=heading.closest("section, .vb-cta, .hotel-booking, .hotel-official-link");
       if(panel && !panel.matches("[data-affiliate-booking-panel]"))panel.remove();
     }
   });
+
+  /* Rebuild the affiliate panel after legacy cleanup so stale panels cannot bypass removal. */
+  main.querySelectorAll("[data-affiliate-booking-panel]").forEach(el=>el.remove());
   if(!tripUrl)return;
 
   const panel=document.createElement("section");
