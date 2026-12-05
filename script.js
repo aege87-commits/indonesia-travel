@@ -43,14 +43,38 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
   if(!main)return;
 
   if(main.querySelector("[data-affiliate-booking-panel]"))return;
+
+  /* Consolidate repeated hotel booking CTAs into one clear booking area. */
+  const oldBooking=main.querySelector(".hotel-booking");
+  const oldCta=main.querySelector(".vb-cta");
+  let officialHref=oldBooking?.querySelector("a[href]")?.href||oldCta?.querySelector("a[href]")?.href||"";
+  if(!officialHref){
+    const officialLink=Array.from(main.querySelectorAll("a[href]")).find(a=>/공식 홈페이지|공식 사이트|공식 예약/i.test(a.textContent||""));
+    if(officialLink)officialHref=officialLink.href;
+  }
+  if(oldBooking)oldBooking.remove();
+  if(oldCta)oldCta.remove();
+  main.querySelectorAll(".vb-actions a, .hotel-actions a").forEach(a=>{
+    if(/공식 홈페이지|공식 객실 안내|공식 사이트|공식 예약/i.test(a.textContent||""))a.remove();
+  });
+
   const panel=document.createElement("section");
   panel.className="affiliate-booking-panel";
   panel.setAttribute("data-affiliate-booking-panel","");
   const heading=document.createElement("h2");
-  heading.textContent="예약 사이트에서 조건 비교하기";
+  heading.textContent="객실 요금 및 예약 확인";
   const intro=document.createElement("p");
-  intro.textContent="객실 유형, 조식, 세금·봉사료, 취소 및 환불 조건을 같은 기준으로 비교한 뒤 예약하세요.";
+  intro.textContent="원하는 예약 경로를 선택하세요. 날짜와 인원에 따른 객실 요금, 조식 포함 여부, 세금 및 취소·환불 조건을 결제 전에 확인하세요.";
   panel.append(heading,intro);
+
+  if(officialHref){
+    const official=document.createElement("a");
+    official.href=officialHref;
+    official.textContent="호텔 공식 홈페이지에서 객실·예약 확인";
+    official.target="_blank";
+    official.rel="noopener";
+    panel.append(official);
+  }
   let activeCount=0;
   affiliateConfig.priority.forEach(key=>{
     const provider=affiliateConfig.providers[key];
@@ -58,7 +82,7 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
     if(!href)return;
     const link=document.createElement("a");
     link.href=href;
-    link.textContent=provider.label+"에서 예약 조건 확인";
+    link.textContent=provider.label+"에서 요금 및 예약 조건 비교";
     link.target="_blank";
     link.rel="sponsored nofollow noopener";
     panel.append(link);
@@ -67,15 +91,13 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
   if(activeCount===0){
     const pending=document.createElement("p");
     pending.className="affiliate-pending";
-    pending.textContent="Agoda 승인 및 호텔별 추적 링크 발급 또는 Trip.com 등 제휴 서비스의 실제 링크 설정 후 이곳에 예약 버튼을 연결합니다. 현재 이 사이트에는 제휴 추적 링크가 적용되어 있지 않습니다.";
+    pending.textContent="현재 연결된 제휴 예약 사이트가 없습니다. 호텔 공식 홈페이지에서 객실과 예약 조건을 확인하세요.";
     panel.append(pending);
   }else{
     const note=document.createElement("p");
     note.className="affiliate-disclosure-inline";
-    note.textContent="일부 링크는 제휴 링크일 수 있으며, 예약이 완료되면 운영자가 수수료를 받을 수 있습니다. 예약 금액과 조건은 각 예약 사이트에서 확인하세요.";
+    note.textContent="Trip.com 등 일부 링크는 제휴 링크이며, 예약이 완료되면 운영자가 수수료를 받을 수 있습니다. 예약 금액과 조건은 각 예약 사이트에서 확인하세요.";
     panel.append(note);
   }
-  const existing=main.querySelector(".hotel-booking");
-  if(existing)existing.insertAdjacentElement("afterend",panel);
-  else main.append(panel);
+  main.append(panel);
 })();
