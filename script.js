@@ -48,10 +48,16 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
     ? affiliateConfig.providers.tripcom.links[slug]
     : "";
 
-  /* Only replace legacy booking cards when a verified affiliate URL exists.
-     If no affiliate URL is configured, preserve the hotel's existing official booking link. */
+  /* Remove obsolete hotel-owned room/booking panels on every hotel page.
+     Keep hotel facts/contact details and only add the approved Trip.com panel when configured. */
+  main.querySelectorAll(".vb-cta, .hotel-booking, .booking, .hotel-official-link, [data-old-booking-panel]").forEach(el=>el.remove());
+  main.querySelectorAll("h1,h2,h3,h4").forEach(heading=>{
+    if(/객실 확인 및 예약|예약하기|공식 홈페이지.*예약|공식 홈페이지 및 예약/i.test(heading.textContent||"")){
+      const panel=heading.closest("section, .booking, .hotel-booking, .hotel-official-link, .vb-cta");
+      if(panel && !panel.matches("[data-affiliate-booking-panel]"))panel.remove();
+    }
+  });
   if(!tripUrl)return;
-  main.querySelectorAll(".vb-cta, .hotel-booking, [data-old-booking-panel]").forEach(el=>el.remove());
 
   const panel=document.createElement("section");
   panel.className="affiliate-booking-panel";
