@@ -31,7 +31,7 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
     priority:["agoda","tripcom","coupangTravel"],
     providers:{
       agoda:{label:"Agoda",enabled:false,links:{}},
-      tripcom:{label:"Trip.com",enabled:false,links:{}},
+      tripcom:{label:"Trip.com",enabled:true,links:{"capella-ubud":"https://kr.trip.com/hotels/bali-hotel-detail-21877118/capella-ubud-bali/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576"}},
       coupangTravel:{label:"쿠팡 트래블",enabled:false,links:{}}
     }
   };
