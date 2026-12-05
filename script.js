@@ -44,60 +44,30 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
 
   if(main.querySelector("[data-affiliate-booking-panel]"))return;
 
-  /* Consolidate repeated hotel booking CTAs into one clear booking area. */
-  const oldBooking=main.querySelector(".hotel-booking");
-  const oldCta=main.querySelector(".vb-cta");
-  let officialHref=oldBooking?.querySelector("a[href]")?.href||oldCta?.querySelector("a[href]")?.href||"";
-  if(!officialHref){
-    const officialLink=Array.from(main.querySelectorAll("a[href]")).find(a=>/공식 홈페이지|공식 사이트|공식 예약/i.test(a.textContent||""));
-    if(officialLink)officialHref=officialLink.href;
-  }
-  if(oldBooking)oldBooking.remove();
-  if(oldCta)oldCta.remove();
-  main.querySelectorAll(".vb-actions a, .hotel-actions a").forEach(a=>{
-    if(/공식 홈페이지|공식 객실 안내|공식 사이트|공식 예약/i.test(a.textContent||""))a.remove();
-  });
+  /* Keep the three hotel information buttons at the top.
+     Remove duplicate booking cards and show only the Trip.com affiliate CTA. */
+  main.querySelectorAll(".vb-cta, .hotel-booking, [data-old-booking-panel]").forEach(el=>el.remove());
+
+  const tripUrl=affiliateConfig.providers.tripcom.enabled
+    ? affiliateConfig.providers.tripcom.links[slug]
+    : "";
+  if(!tripUrl)return;
 
   const panel=document.createElement("section");
   panel.className="affiliate-booking-panel";
   panel.setAttribute("data-affiliate-booking-panel","");
   const heading=document.createElement("h2");
-  heading.textContent="객실 요금 및 예약 확인";
+  heading.textContent="Trip.com 객실 예약";
   const intro=document.createElement("p");
-  intro.textContent="원하는 예약 경로를 선택하세요. 날짜와 인원에 따른 객실 요금, 조식 포함 여부, 세금 및 취소·환불 조건을 결제 전에 확인하세요.";
-  panel.append(heading,intro);
-
-  if(officialHref){
-    const official=document.createElement("a");
-    official.href=officialHref;
-    official.textContent="호텔 공식 홈페이지에서 객실·예약 확인";
-    official.target="_blank";
-    official.rel="noopener";
-    panel.append(official);
-  }
-  let activeCount=0;
-  affiliateConfig.priority.forEach(key=>{
-    const provider=affiliateConfig.providers[key];
-    const href=provider&&provider.enabled&&provider.links[slug];
-    if(!href)return;
-    const link=document.createElement("a");
-    link.href=href;
-    link.textContent=provider.label+"에서 요금 및 예약 조건 비교";
-    link.target="_blank";
-    link.rel="sponsored nofollow noopener";
-    panel.append(link);
-    activeCount++;
-  });
-  if(activeCount===0){
-    const pending=document.createElement("p");
-    pending.className="affiliate-pending";
-    pending.textContent="현재 연결된 제휴 예약 사이트가 없습니다. 호텔 공식 홈페이지에서 객실과 예약 조건을 확인하세요.";
-    panel.append(pending);
-  }else{
-    const note=document.createElement("p");
-    note.className="affiliate-disclosure-inline";
-    note.textContent="Trip.com 등 일부 링크는 제휴 링크이며, 예약이 완료되면 운영자가 수수료를 받을 수 있습니다. 예약 금액과 조건은 각 예약 사이트에서 확인하세요.";
-    panel.append(note);
-  }
+  intro.textContent="투숙 날짜와 인원을 선택해 객실 요금, 조식 포함 여부, 세금 및 취소·환불 조건을 확인하세요.";
+  const link=document.createElement("a");
+  link.href=tripUrl;
+  link.textContent="Trip.com에서 객실 요금 및 예약 확인 ↗";
+  link.target="_blank";
+  link.rel="sponsored nofollow noopener";
+  const note=document.createElement("p");
+  note.className="affiliate-disclosure-inline";
+  note.textContent="이 링크는 제휴 링크이며, 예약이 완료되면 운영자가 수수료를 받을 수 있습니다.";
+  panel.append(heading,intro,link,note);
   main.append(panel);
 })();
