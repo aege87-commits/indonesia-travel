@@ -30,7 +30,7 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
   const affiliateConfig={
     priority:["agoda","tripcom","coupangTravel"],
     providers:{
-      agoda:{label:"Agoda",enabled:false,links:{}},
+      agoda:{label:"Agoda",enabled:true,links:{}},
       tripcom:{label:"Trip.com",enabled:true,links:{"capella-ubud":"https://kr.trip.com/hotels/bali-hotel-detail-21877118/capella-ubud-bali/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","viceroy-bali":"https://kr.trip.com/hotels/bali-hotel-detail-992135/viceroy-bali/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","alaya-resort-ubud":"https://kr.trip.com/hotels/bali-hotel-detail-687306/alaya-resort-ubud/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","como-canggu":"https://kr.trip.com/hotels/bali-hotel-detail-15772747/como-canggu/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","hotel-indigo-seminyak":"https://kr.trip.com/hotels/bali-hotel-detail-7599479/hotel-indigo-bali-seminyak-beach-by-ihg/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","alila-seminyak":"https://kr.trip.com/hotels/bali-hotel-detail-2887711/alila-seminyak-bali/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","andaz-bali":"https://kr.trip.com/hotels/bali-hotel-detail-58756252/andaz-bali-by-hyatt/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","apurva-kempinski":"https://kr.trip.com/hotels/bali-hotel-detail-25195229/the-apurva-kempinski-bali/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","sofitel-nusa-dua":"https://kr.trip.com/hotels/bali-hotel-detail-925187/sofitel-bali-nusa-dua-beach-resort/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","novotel-bali-benoa":"https://kr.trip.com/hotels/bali-hotel-detail-1460767/novotel-bali-benoa/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","westin-nusa-dua":"https://kr.trip.com/hotels/bali-hotel-detail-992162/the-westin-resort-nusa-dua-bali/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","the-langham-jakarta":"https://kr.trip.com/hotels/south-jakarta-city-hotel-detail-76173465/the-langham-jakarta/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","langham-jakarta":"https://kr.trip.com/hotels/south-jakarta-city-hotel-detail-76173465/the-langham-jakarta/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","ritz-carlton-jakarta-pacific-place":"https://kr.trip.com/hotels/south-jakarta-city-hotel-detail-2550924/the-residences-at-the-ritz-carlton-jakarta-pacific-place/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","four-seasons-hotel-jakarta":"https://kr.trip.com/hotels/south-jakarta-city-hotel-detail-2198756/four-seasons-hotel-jakarta/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","four-seasons-jakarta":"https://kr.trip.com/hotels/south-jakarta-city-hotel-detail-2198756/four-seasons-hotel-jakarta/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","shangri-la-jakarta":"https://kr.trip.com/hotels/central-jakarta-city-hotel-detail-994035/shangri-la-hotel-jakarta/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","jw-marriott-jakarta":"https://kr.trip.com/hotels/south-jakarta-city-hotel-detail-2134606/jw-marriott-hotel-jakarta/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","fairmont-jakarta":"https://kr.trip.com/hotels/central-jakarta-city-hotel-detail-1876303/fairmont-jakarta/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","ritz-carlton-jakarta-mega-kuningan":"https://kr.trip.com/hotels/south-jakarta-city-hotel-detail-2322320/the-ritz-carlton-jakarta-mega-kuningan/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","ritz-carlton-jakarta":"https://kr.trip.com/hotels/south-jakarta-city-hotel-detail-2322320/the-ritz-carlton-jakarta-mega-kuningan/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","st-regis-jakarta":"https://kr.trip.com/hotels/south-jakarta-city-hotel-detail-95292432/the-st-regis-jakarta/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","hotel-indonesia-kempinski-jakarta":"https://kr.trip.com/hotels/central-jakarta-city-hotel-detail-689188/hotel-indonesia-kempinski-jakarta/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","kempinski-jakarta":"https://kr.trip.com/hotels/central-jakarta-city-hotel-detail-689188/hotel-indonesia-kempinski-jakarta/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","the-hermitage-jakarta":"https://kr.trip.com/hotels/central-jakarta-city-hotel-detail-1547271/the-hermitage-a-tribute-portfolio-hotel-jakarta/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","ascott-jakarta":"https://kr.trip.com/hotels/central-jakarta-city-hotel-detail-689110/ascott-jakarta/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","pullman-jakarta-indonesia":"https://kr.trip.com/hotels/central-jakarta-city-hotel-detail-1618742/pullman-jakarta-indonesia-thamrin-cbd/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","pullman-jakarta-thamrin":"https://kr.trip.com/hotels/central-jakarta-city-hotel-detail-1618742/pullman-jakarta-indonesia-thamrin-cbd/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","grand-hyatt-jakarta":"https://kr.trip.com/hotels/central-jakarta-city-hotel-detail-1889014/grand-hyatt-jakarta/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","oberoi-lombok":"https://kr.trip.com/hotels/sigar-penjalin-hotel-detail-690527/the-oberoi-lombok/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","jeeva-klui-resort":"https://kr.trip.com/hotels/malaka-hotel-detail-2030779/jeeva-klui-resort/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","the-lombok-lodge":"https://kr.trip.com/hotels/sigar-penjalin-hotel-detail-1486391/the-lombok-lodge-suites-private-villas/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","katamaran-hotel-resort-lombok":"https://kr.trip.com/hotels/senggigi-hotel-detail-5610998/katamaran-hotel-resort-lombok/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","katamaran-lombok":"https://kr.trip.com/hotels/senggigi-hotel-detail-5610998/katamaran-hotel-resort-lombok/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","qunci-villas-resort":"https://kr.trip.com/hotels/senggigi-hotel-detail-690501/qunci-villas-resort/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","qunci-villas-lombok":"https://kr.trip.com/hotels/senggigi-hotel-detail-690501/qunci-villas-resort/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","sheraton-senggigi-beach-resort":"https://kr.trip.com/hotels/senggigi-hotel-detail-690498/sheraton-senggigi-beach-resort/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","sheraton-senggigi":"https://kr.trip.com/hotels/senggigi-hotel-detail-690498/sheraton-senggigi-beach-resort/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","novotel-lombok-resort-villas":"https://kr.trip.com/hotels/pujut-hotel-detail-1460785/novotel-lombok-resort-and-villas/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","novotel-lombok":"https://kr.trip.com/hotels/pujut-hotel-detail-1460785/novotel-lombok-resort-and-villas/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","pullman-lombok-mandalika-beach-resort":"https://kr.trip.com/hotels/pujut-hotel-detail-80938654/pullman-lombok-mandalika-beach-resort/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","pullman-lombok-mandalika":"https://kr.trip.com/hotels/pujut-hotel-detail-80938654/pullman-lombok-mandalika-beach-resort/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","the-sira-lombok":"https://kr.trip.com/hotels/sigar-penjalin-hotel-detail-120343018/the-sira-a-luxury-collection-resort-and-spa-lombok/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","holiday-resort-lombok":"https://kr.trip.com/hotels/senggigi-hotel-detail-1485508/holiday-resort-lombok/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","sudamala-resort-senggigi":"https://kr.trip.com/hotels/senggigi-hotel-detail-2198437/sudamala-suites-and-villas-senggigi/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576","sudamala-senggigi":"https://kr.trip.com/hotels/senggigi-hotel-detail-2198437/sudamala-suites-and-villas-senggigi/?Allianceid=11346875&SID=335981290&trip_sub1=&trip_sub3=D21840576"}},
       coupangTravel:{label:"쿠팡 트래블",enabled:false,links:{}}
     }
@@ -64,25 +64,63 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
     }
   });
 
-  /* Rebuild the affiliate panel after legacy cleanup so stale panels cannot bypass removal. */
+  /* Rebuild the affiliate panels after legacy cleanup so stale panels cannot bypass removal. */
   main.querySelectorAll("[data-affiliate-booking-panel]").forEach(el=>el.remove());
-  if(!tripUrl)return;
 
-  const panel=document.createElement("section");
-  panel.className="affiliate-booking-panel";
-  panel.setAttribute("data-affiliate-booking-panel","");
-  const heading=document.createElement("h2");
-  heading.textContent="Trip.com 객실 예약";
-  const intro=document.createElement("p");
-  intro.textContent="투숙 날짜와 인원을 선택해 객실 요금, 조식 포함 여부, 세금 및 취소·환불 조건을 확인하세요.";
-  const link=document.createElement("a");
-  link.href=tripUrl;
-  link.textContent="Trip.com에서 객실 요금 및 예약 확인 ↗";
-  link.target="_blank";
-  link.rel="sponsored nofollow noopener";
-  const note=document.createElement("p");
-  note.className="affiliate-disclosure-inline";
-  note.textContent="이 링크는 제휴 링크이며, 예약이 완료되면 운영자가 수수료를 받을 수 있습니다.";
-  panel.append(heading,intro,link,note);
-  main.append(panel);
+  /* Agoda (CJ) region links: one tracked link per region, opens Agoda's Korean region hotel list. */
+  const cj="https://www.anrdoezrs.net/click-101969673-17364407?url=";
+  const agodaRegions={
+    bali:{label:"발리",url:cj+encodeURIComponent("https://www.agoda.com/ko-kr/city/bali-id.html")},
+    jakarta:{label:"자카르타",url:cj+encodeURIComponent("https://www.agoda.com/ko-kr/city/jakarta-id.html")},
+    lombok:{label:"롬복",url:cj+encodeURIComponent("https://www.agoda.com/ko-kr/city/lombok-id.html")}
+  };
+  const slugRegion={
+    "alaya-resort-ubud":"bali","alila-seminyak":"bali","andaz-bali":"bali","apurva-kempinski":"bali","capella-ubud":"bali","como-canggu":"bali","hotel-indigo-seminyak":"bali","novotel-bali-benoa":"bali","sofitel-nusa-dua":"bali","viceroy-bali":"bali","westin-nusa-dua":"bali",
+    "fairmont-jakarta":"jakarta","four-seasons-jakarta":"jakarta","grand-hyatt-jakarta":"jakarta","jw-marriott-jakarta":"jakarta","kempinski-jakarta":"jakarta","langham-jakarta":"jakarta","mandarin-oriental-jakarta":"jakarta","pullman-jakarta-thamrin":"jakarta","ritz-carlton-jakarta":"jakarta","shangri-la-jakarta":"jakarta",
+    "holiday-resort-lombok":"lombok","katamaran-lombok":"lombok","novotel-lombok":"lombok","oberoi-lombok":"lombok","pondok-santi-gili":"lombok","pullman-lombok-mandalika":"lombok","qunci-villas-lombok":"lombok","sheraton-senggigi":"lombok","sudamala-senggigi":"lombok","the-sira-lombok":"lombok"
+  };
+
+  function makePanel(provider,title,introText,linkText,url){
+    const panel=document.createElement("section");
+    panel.className="affiliate-booking-panel";
+    panel.setAttribute("data-affiliate-booking-panel",provider);
+    const heading=document.createElement("h2");
+    heading.textContent=title;
+    const intro=document.createElement("p");
+    intro.textContent=introText;
+    const link=document.createElement("a");
+    link.href=url;
+    link.textContent=linkText;
+    link.target="_blank";
+    link.rel="sponsored nofollow noopener";
+    const note=document.createElement("p");
+    note.className="affiliate-disclosure-inline";
+    note.textContent="이 링크는 제휴 링크이며, 예약이 완료되면 운영자가 수수료를 받을 수 있습니다. 추천 순위와 호텔 설명은 제휴 여부와 무관합니다.";
+    panel.append(heading,intro,link,note);
+    return panel;
+  }
+
+  const panels=[];
+  const region=agodaRegions[slugRegion[slug]];
+  if(affiliateConfig.providers.agoda.enabled && region){
+    const h1=document.querySelector("main h1");
+    const hotelName=h1?(h1.textContent||"").replace(/\s+/g," ").trim():"";
+    panels.push(makePanel(
+      "agoda",
+      "Agoda에서 요금 확인",
+      "Agoda의 "+region.label+" 호텔 목록 페이지로 이동합니다."+(hotelName?" 검색창에 ‘"+hotelName+"’을 입력한 뒤 ":" ")+"투숙 날짜와 인원을 선택해 객실 요금, 조식 포함 여부, 세금 및 취소·환불 조건을 확인하세요.",
+      "Agoda "+region.label+" 호텔 목록 보기 ↗",
+      region.url
+    ));
+  }
+  if(tripUrl){
+    panels.push(makePanel(
+      "tripcom",
+      "Trip.com 객실 예약",
+      "투숙 날짜와 인원을 선택해 객실 요금, 조식 포함 여부, 세금 및 취소·환불 조건을 확인하세요.",
+      "Trip.com에서 객실 요금 및 예약 확인 ↗",
+      tripUrl
+    ));
+  }
+  panels.forEach(p=>main.append(p));
 })();
