@@ -95,8 +95,10 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
     link.rel="sponsored nofollow noopener";
     const note=document.createElement("p");
     note.className="affiliate-disclosure-inline";
-    note.textContent="이 링크는 제휴 링크이며, 예약이 완료되면 운영자가 수수료를 받을 수 있습니다. 추천 순위와 호텔 설명은 제휴 여부와 무관합니다.";
-    panel.append(heading,intro,link,note);
+    const adLabel=document.createElement("b");
+    adLabel.textContent="[광고]";
+    note.append(adLabel," 아래 버튼은 제휴 링크입니다. 이 링크로 예약하시면 운영자가 수수료를 받습니다. 추천 순위와 호텔 설명은 제휴 여부와 무관합니다.");
+    panel.append(heading,intro,note,link);
     return panel;
   }
 
