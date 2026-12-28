@@ -80,6 +80,14 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
     "holiday-resort-lombok":"lombok","katamaran-lombok":"lombok","novotel-lombok":"lombok","oberoi-lombok":"lombok","pondok-santi-gili":"lombok","pullman-lombok-mandalika":"lombok","qunci-villas-lombok":"lombok","sheraton-senggigi":"lombok","sudamala-senggigi":"lombok","the-sira-lombok":"lombok"
   };
 
+  /* Hotel-specific Agoda pages (each opened and confirmed on Agoda KR). Others fall back to the region list. */
+  const agodaHotels={
+    "sofitel-nusa-dua":"https://www.agoda.com/ko-kr/sofitel-bali-nusa-dua-beach-resort/hotel/bali-id.html",
+    "grand-hyatt-jakarta":"https://www.agoda.com/ko-kr/grand-hyatt-jakarta/hotel/jakarta-id.html",
+    "fairmont-jakarta":"https://www.agoda.com/ko-kr/fairmont-jakarta-hotel/hotel/jakarta-id.html",
+    "ritz-carlton-jakarta":"https://www.agoda.com/ko-kr/the-ritz-carlton-jakarta-mega-kuningan/hotel/jakarta-id.html"
+  };
+
   function makePanel(provider,title,introText,linkText,url){
     const panel=document.createElement("section");
     panel.className="affiliate-booking-panel";
@@ -104,7 +112,15 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
 
   const panels=[];
   const region=agodaRegions[slugRegion[slug]];
-  if(affiliateConfig.providers.agoda.enabled && region){
+  if(affiliateConfig.providers.agoda.enabled && agodaHotels[slug]){
+    panels.push(makePanel(
+      "agoda",
+      "Agoda에서 요금 확인",
+      "이 호텔의 Agoda 예약 페이지로 이동합니다. 투숙 날짜와 인원을 선택해 객실 요금, 조식 포함 여부, 세금 및 취소·환불 조건을 확인하세요.",
+      "Agoda에서 이 호텔 요금 보기 ↗",
+      cj+encodeURIComponent(agodaHotels[slug])
+    ));
+  }else if(affiliateConfig.providers.agoda.enabled && region){
     const h1=document.querySelector("main h1");
     const hotelName=h1?(h1.textContent||"").replace(/\s+/g," ").trim():"";
     panels.push(makePanel(
