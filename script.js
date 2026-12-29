@@ -102,6 +102,16 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
     "mandarin-oriental-jakarta":"https://www.agoda.com/ko-kr/mandarin-oriental-jakarta/hotel/jakarta-id.html",
     "pullman-jakarta-thamrin":"https://www.agoda.com/ko-kr/pullman-jakarta-indonesia/hotel/jakarta-id.html",
     "shangri-la-jakarta":"https://www.agoda.com/ko-kr/shangri-la-hotel-jakarta_9/hotel/jakarta-id.html",
+    "katamaran-lombok":"https://www.agoda.com/ko-kr/katamaran-hotel-resort/hotel/lombok-id.html",
+    "qunci-villas-lombok":"https://www.agoda.com/ko-kr/qunci-villas-hotel/hotel/lombok-id.html",
+    "sheraton-senggigi":"https://www.agoda.com/ko-kr/sheraton-senggigi-beach-resort/hotel/lombok-id.html",
+    "novotel-lombok":"https://www.agoda.com/ko-kr/novotel-lombok-resort-villas/hotel/lombok-id.html",
+    "holiday-resort-lombok":"https://www.agoda.com/ko-kr/holiday-resort-lombok/hotel/lombok-id.html",
+    "oberoi-lombok":"https://www.agoda.com/ko-kr/the-oberoi-lombok/hotel/lombok-id.html",
+    "pondok-santi-gili":"https://www.agoda.com/ko-kr/pondok-santi-estate/hotel/lombok-id.html",
+    "pullman-lombok-mandalika":"https://www.agoda.com/ko-kr/pullman-lombok-mandalika-beach-resort/hotel/lombok-id.html",
+    "sudamala-senggigi":"https://www.agoda.com/ko-kr/sudamala-suites-villas-senggigi/hotel/lombok-id.html",
+    "the-sira-lombok":"https://www.agoda.com/ko-kr/the-sira-a-luxury-collection-resort-and-spa-lombok/hotel/lombok-id.html",
     "ritz-carlton-jakarta":"https://www.agoda.com/ko-kr/the-ritz-carlton-jakarta-mega-kuningan/hotel/jakarta-id.html"
   };
 
