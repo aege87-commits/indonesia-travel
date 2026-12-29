@@ -95,6 +95,13 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
     "novotel-bali-benoa":"https://www.agoda.com/ko-kr/novotel-bali-benoa-hotel/hotel/bali-id.html",
     "viceroy-bali":"https://www.agoda.com/ko-kr/viceroy-bali_15/hotel/bali-id.html",
     "alaya-resort-ubud":"https://www.agoda.com/ko-kr/alaya-resort-ubud/hotel/bali-id.html",
+    "four-seasons-jakarta":"https://www.agoda.com/ko-kr/hotel-four-season-gatot-subroto/hotel/all/jakarta-id.html",
+    "jw-marriott-jakarta":"https://www.agoda.com/ko-kr/jw-marriott-hotel-jakarta_11/hotel/jakarta-id.html",
+    "kempinski-jakarta":"https://www.agoda.com/ko-kr/hotel-indonesia-kempinski-jakarta/hotel/jakarta-id.html",
+    "langham-jakarta":"https://www.agoda.com/ko-kr/the-langham-jakarta/hotel/jakarta-id.html",
+    "mandarin-oriental-jakarta":"https://www.agoda.com/ko-kr/mandarin-oriental-jakarta/hotel/jakarta-id.html",
+    "pullman-jakarta-thamrin":"https://www.agoda.com/ko-kr/pullman-jakarta-indonesia/hotel/jakarta-id.html",
+    "shangri-la-jakarta":"https://www.agoda.com/ko-kr/shangri-la-hotel-jakarta_9/hotel/jakarta-id.html",
     "ritz-carlton-jakarta":"https://www.agoda.com/ko-kr/the-ritz-carlton-jakarta-mega-kuningan/hotel/jakarta-id.html"
   };
 
