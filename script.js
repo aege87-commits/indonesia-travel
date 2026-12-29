@@ -85,6 +85,16 @@ document.querySelectorAll(".menu-toggle").forEach((btn,index)=>{
     "sofitel-nusa-dua":"https://www.agoda.com/ko-kr/sofitel-bali-nusa-dua-beach-resort/hotel/bali-id.html",
     "grand-hyatt-jakarta":"https://www.agoda.com/ko-kr/grand-hyatt-jakarta/hotel/jakarta-id.html",
     "fairmont-jakarta":"https://www.agoda.com/ko-kr/fairmont-jakarta-hotel/hotel/jakarta-id.html",
+    "capella-ubud":"https://www.agoda.com/ko-kr/capella-ubud/hotel/bali-id.html",
+    "alila-seminyak":"https://www.agoda.com/ko-kr/alila-seminyak/hotel/bali-id.html",
+    "westin-nusa-dua":"https://www.agoda.com/ko-kr/the-westin-resort-nusa-dua-bali/hotel/bali-id.html",
+    "andaz-bali":"https://www.agoda.com/ko-kr/andaz-bali/hotel/bali-id.html",
+    "apurva-kempinski":"https://www.agoda.com/ko-kr/the-apurva-kempinski-bali_2/hotel/bali-id.html",
+    "como-canggu":"https://www.agoda.com/ko-kr/como-uma-canggu_5/hotel/bali-id.html",
+    "hotel-indigo-seminyak":"https://www.agoda.com/ko-kr/hotel-indigo-bali-seminyak-beach/hotel/bali-id.html",
+    "novotel-bali-benoa":"https://www.agoda.com/ko-kr/novotel-bali-benoa-hotel/hotel/bali-id.html",
+    "viceroy-bali":"https://www.agoda.com/ko-kr/viceroy-bali_15/hotel/bali-id.html",
+    "alaya-resort-ubud":"https://www.agoda.com/ko-kr/alaya-resort-ubud/hotel/bali-id.html",
     "ritz-carlton-jakarta":"https://www.agoda.com/ko-kr/the-ritz-carlton-jakarta-mega-kuningan/hotel/jakarta-id.html"
   };
 
